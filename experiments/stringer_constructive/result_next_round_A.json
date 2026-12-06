@@ -1,0 +1,73 @@
+{
+  "summary": {
+    "M-C2|constructive": {
+      "conv": 13.086573878828009,
+      "e200": 12.960571202536414,
+      "epochs": 3000.0,
+      "conv_all": false
+    },
+    "M-C2|random": {
+      "conv": 13.061377907959898,
+      "e200": 13.05332992914332,
+      "epochs": 3000.0,
+      "conv_all": false
+    },
+    "M-rand|constructive": {
+      "conv": 13.31163336949073,
+      "e200": 15.502766522295644,
+      "epochs": 3000.0,
+      "conv_all": false
+    },
+    "M-rand|random": {
+      "conv": 13.308373091867603,
+      "e200": 13.501022593664619,
+      "epochs": 3000.0,
+      "conv_all": false
+    },
+    "M-shuf|constructive": {
+      "conv": 13.10400320447529,
+      "e200": 15.40533799529851,
+      "epochs": 3000.0,
+      "conv_all": false
+    },
+    "M-shuf|random": {
+      "conv": 13.097145818469093,
+      "e200": 13.155385265192189,
+      "epochs": 3000.0,
+      "conv_all": false
+    },
+    "M-C2|init_effect_conv": 0.025195970868111317,
+    "M-C2|budget_gap_constr": -0.1260026762915949,
+    "M-C2|budget_gap_rand": -0.008047978816577483,
+    "M-rand|init_effect_conv": 0.0032602776231271946,
+    "M-rand|budget_gap_constr": 2.1911331528049143,
+    "M-rand|budget_gap_rand": 0.1926495017970158,
+    "M-shuf|init_effect_conv": 0.006857386006197785,
+    "M-shuf|budget_gap_constr": 2.301334790823219,
+    "M-shuf|budget_gap_rand": 0.05823944672309622
+  },
+  "tests": {
+    "S1": {
+      "mean": -0.2469951839077062,
+      "ci": [
+        -0.32638023370791674,
+        -0.16761013410749565
+      ],
+      "p": 0.000988159127321599,
+      "same_direction": 5,
+      "p_holm": 0.001976318254643198,
+      "pass": false
+    },
+    "S2": {
+      "mean": -0.035767910509194326,
+      "ci": [
+        -0.06277628321466244,
+        -0.008759537803726208
+      ],
+      "p": 0.021272410714343423,
+      "same_direction": 5,
+      "p_holm": 0.021272410714343423,
+      "pass": false
+    }
+  }
+}

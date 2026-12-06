@@ -1,0 +1,7 @@
+# Versions the results in this repo were produced with (Python 3.13).
+numpy==2.5.2
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+torch==2.15.0        # threshold_limit stages 3-5 (gradient-trained threshold networks); CUDA optional
+h5py==3.16.0         # optional: only constructive_advantage stage 5a (MC_Maze)

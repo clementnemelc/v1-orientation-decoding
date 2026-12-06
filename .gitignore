@@ -1,0 +1,60 @@
+# ===========================================================================
+# BioIntegrator V2 - what is tracked and what is not
+#
+# Three kinds of file live in this checkout, and each has exactly one rule:
+#
+#   source    tracked. Never matched below.
+#   artefact  results/, checkpoints/. Regenerable from a config + this code.
+#   scratch   .tmp/, caches. Deletable at any moment, worth no commit.
+#
+# The rules are deliberately NARROW.  A blanket "*.json" or "*.png" (as V1's
+# .gitignore had) would hide web/models/, web/runs/ and vendor/v1_models/,
+# which are *shipped data*: the viewer and its tests need them, and the V1
+# regression tests read the vendored artefacts.  See docs/FOLDER_CONVENTIONS.md.
+# ===========================================================================
+
+# --- Python bytecode and build residue --------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# --- Test scratch and caches ------------------------------------------
+# pytest writes these inside the checkout because the OS temp directory is not
+# always writable (see web/tests/conftest.py); the browser smoke tests use
+# web/tests/.tmp/ for the same reason.
+.pytest_cache/
+.pytest_tmp/
+pytest-cache-files-*/
+.coverage
+coverage.xml
+htmlcov/
+
+# --- Scratch space ----------------------------------------------------
+# Headless viewer runs point Chrome at --user-data-dir=.tmp/<name>; one stale
+# set of those was once 591 MB across 7,556 files.  Nothing here is a
+# deliverable: it is a browser profile, not a result.
+.tmp/
+**/.tmp/
+
+# --- Run output -------------------------------------------------------
+# results/<run_id>/ is rebuildable from its config.json plus this code, so run
+# output is never committed.  Keep the example directories the viewer ships
+# (web/models/, web/runs/) out of these rules - they are fixtures.
+results/
+checkpoints/
+
+# --- Node bits for the viewer tests (the viewer itself needs none) -----
+node_modules/
+package-lock.json
+web/tests/package-lock.json
+
+# --- Local server noise ------------------------------------------------
+server.log
+*.pid
+
+# Third-party datasets are downloaded separately (see README); never commit them.
+/data/

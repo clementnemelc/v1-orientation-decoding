@@ -1,0 +1,289 @@
+{
+  "results": [
+    {
+      "tag": "GT2_2019_04_17_1",
+      "threshold": 0.0,
+      "seeds": [
+        {
+          "seed": 0,
+          "mae_unfrozen": 13.15309933720592,
+          "first_target": 52,
+          "delta_norm": 0.5074775959723381,
+          "base_norm": 1.1556438486489418,
+          "base_rel_change": 0.4391297514067061
+        },
+        {
+          "seed": 1,
+          "mae_unfrozen": 13.964017182715185,
+          "first_target": 197,
+          "delta_norm": 0.5192603206840909,
+          "base_norm": 1.2098407181658393,
+          "base_rel_change": 0.42919725951270543
+        },
+        {
+          "seed": 2,
+          "mae_unfrozen": 13.474519149089756,
+          "first_target": 25,
+          "delta_norm": 0.45559651556622627,
+          "base_norm": 1.0789715336511758,
+          "base_rel_change": 0.4222507279910271
+        },
+        {
+          "seed": 3,
+          "mae_unfrozen": 14.250593069408545,
+          "first_target": null,
+          "delta_norm": 0.463517434555945,
+          "base_norm": 1.1655245904516862,
+          "base_rel_change": 0.397689965834111
+        },
+        {
+          "seed": 4,
+          "mae_unfrozen": 11.699346405968681,
+          "first_target": 22,
+          "delta_norm": 0.5119621810083502,
+          "base_norm": 1.1682070215915843,
+          "base_rel_change": 0.4382461083913075
+        }
+      ]
+    },
+    {
+      "tag": "GT3_2019_04_17_1",
+      "threshold": 0.5,
+      "seeds": [
+        {
+          "seed": 0,
+          "mae_unfrozen": 14.45045989282589,
+          "first_target": null,
+          "delta_norm": 0.5377462105880566,
+          "base_norm": 1.0752561138341876,
+          "base_rel_change": 0.5001098842117171
+        },
+        {
+          "seed": 1,
+          "mae_unfrozen": 10.465016762035228,
+          "first_target": 8,
+          "delta_norm": 0.5418545127383434,
+          "base_norm": 1.0482077506460048,
+          "base_rel_change": 0.5169342741492652
+        },
+        {
+          "seed": 2,
+          "mae_unfrozen": 10.90529987949444,
+          "first_target": 8,
+          "delta_norm": 0.4955897950338137,
+          "base_norm": 1.0295403944329786,
+          "base_rel_change": 0.48136993721968463
+        },
+        {
+          "seed": 3,
+          "mae_unfrozen": 12.111955810718241,
+          "first_target": 24,
+          "delta_norm": 0.523970660975417,
+          "base_norm": 1.0910940797959774,
+          "base_rel_change": 0.4802250059618264
+        },
+        {
+          "seed": 4,
+          "mae_unfrozen": 13.201254705533882,
+          "first_target": 27,
+          "delta_norm": 0.5105306122595099,
+          "base_norm": 1.0321001566315977,
+          "base_rel_change": 0.49465219918694986
+        }
+      ]
+    },
+    {
+      "tag": "TX38_2019_05_02_2",
+      "threshold": 0.0,
+      "seeds": [
+        {
+          "seed": 0,
+          "mae_unfrozen": 10.559362330088561,
+          "first_target": 5,
+          "delta_norm": 0.4597307720086983,
+          "base_norm": 1.0170223810860077,
+          "base_rel_change": 0.4520360422327496
+        },
+        {
+          "seed": 1,
+          "mae_unfrozen": 12.806233754021378,
+          "first_target": 13,
+          "delta_norm": 0.4051580991116539,
+          "base_norm": 1.0258907764885918,
+          "base_rel_change": 0.39493297765872293
+        },
+        {
+          "seed": 2,
+          "mae_unfrozen": 10.58749112438306,
+          "first_target": 14,
+          "delta_norm": 0.4873932004169298,
+          "base_norm": 1.0645532244456322,
+          "base_rel_change": 0.45783826418851226
+        },
+        {
+          "seed": 3,
+          "mae_unfrozen": 11.395612648297021,
+          "first_target": 9,
+          "delta_norm": 0.4271673391551861,
+          "base_norm": 1.019193996173887,
+          "base_rel_change": 0.41912269966108295
+        },
+        {
+          "seed": 4,
+          "mae_unfrozen": 10.061018850356765,
+          "first_target": 6,
+          "delta_norm": 0.45998790867131395,
+          "base_norm": 1.0194223446217847,
+          "base_rel_change": 0.451224079104841
+        }
+      ]
+    },
+    {
+      "tag": "TX39_2019_05_02_1",
+      "threshold": 0.0,
+      "seeds": [
+        {
+          "seed": 0,
+          "mae_unfrozen": 13.063330353541225,
+          "first_target": 46,
+          "delta_norm": 0.48902071571249484,
+          "base_norm": 1.0654248322193418,
+          "base_rel_change": 0.4589912877226423
+        },
+        {
+          "seed": 1,
+          "mae_unfrozen": 12.043312115772412,
+          "first_target": 24,
+          "delta_norm": 0.45341744228671427,
+          "base_norm": 1.0373935975882322,
+          "base_rel_change": 0.4370736848004435
+        },
+        {
+          "seed": 2,
+          "mae_unfrozen": 14.354887312045271,
+          "first_target": null,
+          "delta_norm": 0.43611995443965934,
+          "base_norm": 1.0542982699007364,
+          "base_rel_change": 0.4136589871102671
+        },
+        {
+          "seed": 3,
+          "mae_unfrozen": 12.038090456025948,
+          "first_target": 28,
+          "delta_norm": 0.4715212767271563,
+          "base_norm": 1.0681806060710322,
+          "base_rel_change": 0.44142467486004844
+        },
+        {
+          "seed": 4,
+          "mae_unfrozen": 12.466897155319272,
+          "first_target": 19,
+          "delta_norm": 0.44609284605770755,
+          "base_norm": 1.0266112281746087,
+          "base_rel_change": 0.4345294828408017
+        }
+      ]
+    },
+    {
+      "tag": "TX40_2019_05_02_1",
+      "threshold": 0.5,
+      "seeds": [
+        {
+          "seed": 0,
+          "mae_unfrozen": 14.762893492560634,
+          "first_target": null,
+          "delta_norm": 0.4840668752899763,
+          "base_norm": 1.1072133325945295,
+          "base_rel_change": 0.43719386412664185
+        },
+        {
+          "seed": 1,
+          "mae_unfrozen": 14.002568852641602,
+          "first_target": 57,
+          "delta_norm": 0.478825191745692,
+          "base_norm": 1.0415323084592327,
+          "base_rel_change": 0.45973148202533576
+        },
+        {
+          "seed": 2,
+          "mae_unfrozen": 17.461302651121073,
+          "first_target": null,
+          "delta_norm": 0.440309927051381,
+          "base_norm": 1.0394602820027528,
+          "base_rel_change": 0.42359475842848154
+        },
+        {
+          "seed": 3,
+          "mae_unfrozen": 15.316617335195525,
+          "first_target": null,
+          "delta_norm": 0.49175928689880094,
+          "base_norm": 1.0531439530131652,
+          "base_rel_change": 0.46694403504037074
+        },
+        {
+          "seed": 4,
+          "mae_unfrozen": 16.170348277962102,
+          "first_target": null,
+          "delta_norm": 0.4521061650428466,
+          "base_norm": 1.037914553389374,
+          "base_rel_change": 0.435590929490323
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "tag": "GT2_2019_04_17_1",
+      "frozen": 13.368035627652597,
+      "unfrozen": 13.308315028877619,
+      "delta_vs_frozen": -0.05972059877497955,
+      "delta_norm": 0.49156280955739007,
+      "base_rel_change": 0.42530276262717137,
+      "epoch14": 74.0
+    },
+    {
+      "tag": "GT3_2019_04_17_1",
+      "frozen": 12.305508907632312,
+      "unfrozen": 12.226797410121538,
+      "delta_vs_frozen": -0.07871149751077695,
+      "delta_norm": 0.5219383583190281,
+      "base_rel_change": 0.49465826014588865,
+      "epoch14": 16.75
+    },
+    {
+      "tag": "TX38_2019_05_02_2",
+      "frozen": 11.093168914475106,
+      "unfrozen": 11.081943741429358,
+      "delta_vs_frozen": -0.011225173045749059,
+      "delta_norm": 0.44788746387275646,
+      "base_rel_change": 0.4350308125691818,
+      "epoch14": 9.4
+    },
+    {
+      "tag": "TX39_2019_05_02_1",
+      "frozen": 12.917846287744911,
+      "unfrozen": 12.793303478540825,
+      "delta_vs_frozen": -0.124542809204085,
+      "delta_norm": 0.4592344470447465,
+      "base_rel_change": 0.4371356234668406,
+      "epoch14": 29.25
+    },
+    {
+      "tag": "TX40_2019_05_02_1",
+      "frozen": 15.485009379929869,
+      "unfrozen": 15.542746121896187,
+      "delta_vs_frozen": 0.05773674196631795,
+      "delta_norm": 0.46941348920573933,
+      "base_rel_change": 0.44461101382223056,
+      "epoch14": 57.0
+    }
+  ],
+  "paired": {
+    "mean": -0.043292667313854526,
+    "ci95": [
+      -0.1296642431880891,
+      0.043078908560380054
+    ],
+    "pass_1deg": false
+  }
+}

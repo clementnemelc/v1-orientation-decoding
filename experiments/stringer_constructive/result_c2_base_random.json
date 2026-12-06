@@ -1,0 +1,718 @@
+{
+  "draws": 3,
+  "results": [
+    {
+      "tag": "GT2_2019_04_17_1",
+      "threshold": 0.0,
+      "seeds": [
+        {
+          "seed": 0,
+          "struct_final": 13.505117642249184,
+          "struct_first": 107,
+          "random": [
+            {
+              "draw": 0,
+              "final": 15.079198823150353,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 15.11088750780039,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 16.40752576669819,
+              "first_target": null
+            }
+          ],
+          "random_mean": 15.532537365882979,
+          "random_min": 15.079198823150353,
+          "random_max": 16.40752576669819
+        },
+        {
+          "seed": 1,
+          "struct_final": 14.527489421809388,
+          "struct_first": null,
+          "random": [
+            {
+              "draw": 0,
+              "final": 15.910667371410547,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 18.109528547351992,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 16.411906849397706,
+              "first_target": null
+            }
+          ],
+          "random_mean": 16.810700922720084,
+          "random_min": 15.910667371410547,
+          "random_max": 18.109528547351992
+        },
+        {
+          "seed": 2,
+          "struct_final": 13.220413261047007,
+          "struct_first": 47,
+          "random": [
+            {
+              "draw": 0,
+              "final": 16.071113324986865,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 14.842889885354861,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 15.106812169090754,
+              "first_target": null
+            }
+          ],
+          "random_mean": 15.34027179314416,
+          "random_min": 14.842889885354861,
+          "random_max": 16.071113324986865
+        },
+        {
+          "seed": 3,
+          "struct_final": 14.460535617081081,
+          "struct_first": null,
+          "random": [
+            {
+              "draw": 0,
+              "final": 16.840714018472333,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 16.56353005154731,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 16.95816972706779,
+              "first_target": null
+            }
+          ],
+          "random_mean": 16.78747126569581,
+          "random_min": 16.56353005154731,
+          "random_max": 16.95816972706779
+        },
+        {
+          "seed": 4,
+          "struct_final": 11.64347316889367,
+          "struct_first": 40,
+          "random": [
+            {
+              "draw": 0,
+              "final": 13.731744062592254,
+              "first_target": 179
+            },
+            {
+              "draw": 1,
+              "final": 14.494662281039018,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 14.135019577354917,
+              "first_target": null
+            }
+          ],
+          "random_mean": 14.120475306995397,
+          "random_min": 13.731744062592254,
+          "random_max": 14.494662281039018
+        }
+      ]
+    },
+    {
+      "tag": "GT3_2019_04_17_1",
+      "threshold": 0.5,
+      "seeds": [
+        {
+          "seed": 0,
+          "struct_final": 14.148541738963482,
+          "struct_first": null,
+          "random": [
+            {
+              "draw": 0,
+              "final": 17.075289753542524,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 16.912321817689108,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 18.018477296986525,
+              "first_target": null
+            }
+          ],
+          "random_mean": 17.335362956072718,
+          "random_min": 16.912321817689108,
+          "random_max": 18.018477296986525
+        },
+        {
+          "seed": 1,
+          "struct_final": 10.45217421161555,
+          "struct_first": 13,
+          "random": [
+            {
+              "draw": 0,
+              "final": 13.911751392833965,
+              "first_target": 196
+            },
+            {
+              "draw": 1,
+              "final": 13.702532485425282,
+              "first_target": 191
+            },
+            {
+              "draw": 2,
+              "final": 13.704814144811227,
+              "first_target": 188
+            }
+          ],
+          "random_mean": 13.773032674356825,
+          "random_min": 13.702532485425282,
+          "random_max": 13.911751392833965
+        },
+        {
+          "seed": 2,
+          "struct_final": 10.656453741915758,
+          "struct_first": 12,
+          "random": [
+            {
+              "draw": 0,
+              "final": 12.180969580213784,
+              "first_target": 121
+            },
+            {
+              "draw": 1,
+              "final": 13.619377497128438,
+              "first_target": 181
+            },
+            {
+              "draw": 2,
+              "final": 13.954038690293164,
+              "first_target": 198
+            }
+          ],
+          "random_mean": 13.251461922545127,
+          "random_min": 12.180969580213784,
+          "random_max": 13.954038690293164
+        },
+        {
+          "seed": 3,
+          "struct_final": 12.19927991963667,
+          "struct_first": 39,
+          "random": [
+            {
+              "draw": 0,
+              "final": 14.578384781121859,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 15.06579579871722,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 14.897916195003717,
+              "first_target": null
+            }
+          ],
+          "random_mean": 14.847365591614265,
+          "random_min": 14.578384781121859,
+          "random_max": 15.06579579871722
+        },
+        {
+          "seed": 4,
+          "struct_final": 12.877792803963523,
+          "struct_first": 42,
+          "random": [
+            {
+              "draw": 0,
+              "final": 15.94236873082792,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 16.15704520812019,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 14.743512900692872,
+              "first_target": null
+            }
+          ],
+          "random_mean": 15.614308946546993,
+          "random_min": 14.743512900692872,
+          "random_max": 16.15704520812019
+        }
+      ]
+    },
+    {
+      "tag": "TX38_2019_05_02_2",
+      "threshold": 0.0,
+      "seeds": [
+        {
+          "seed": 0,
+          "struct_final": 10.495064196536925,
+          "struct_first": 7,
+          "random": [
+            {
+              "draw": 0,
+              "final": 12.665886626315869,
+              "first_target": 143
+            },
+            {
+              "draw": 1,
+              "final": 12.520673991479942,
+              "first_target": 150
+            },
+            {
+              "draw": 2,
+              "final": 13.547386786667204,
+              "first_target": 171
+            }
+          ],
+          "random_mean": 12.911315801487673,
+          "random_min": 12.520673991479942,
+          "random_max": 13.547386786667204
+        },
+        {
+          "seed": 1,
+          "struct_final": 12.899361346179262,
+          "struct_first": 23,
+          "random": [
+            {
+              "draw": 0,
+              "final": 15.474304300379949,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 15.741039718989017,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 14.906904392966357,
+              "first_target": null
+            }
+          ],
+          "random_mean": 15.374082804111774,
+          "random_min": 14.906904392966357,
+          "random_max": 15.741039718989017
+        },
+        {
+          "seed": 2,
+          "struct_final": 10.75689381186579,
+          "struct_first": 23,
+          "random": [
+            {
+              "draw": 0,
+              "final": 12.549855699337655,
+              "first_target": 140
+            },
+            {
+              "draw": 1,
+              "final": 12.933811766651012,
+              "first_target": 154
+            },
+            {
+              "draw": 2,
+              "final": 14.2900676251115,
+              "first_target": null
+            }
+          ],
+          "random_mean": 13.257911697033387,
+          "random_min": 12.549855699337655,
+          "random_max": 14.2900676251115
+        },
+        {
+          "seed": 3,
+          "struct_final": 11.113391211154804,
+          "struct_first": 13,
+          "random": [
+            {
+              "draw": 0,
+              "final": 14.4001409738509,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 13.156035017073918,
+              "first_target": 136
+            },
+            {
+              "draw": 2,
+              "final": 13.557525436734506,
+              "first_target": 173
+            }
+          ],
+          "random_mean": 13.70456714255311,
+          "random_min": 13.156035017073918,
+          "random_max": 14.4001409738509
+        },
+        {
+          "seed": 4,
+          "struct_final": 9.928118225966935,
+          "struct_first": 8,
+          "random": [
+            {
+              "draw": 0,
+              "final": 12.809382714363515,
+              "first_target": 144
+            },
+            {
+              "draw": 1,
+              "final": 12.210567775405039,
+              "first_target": 121
+            },
+            {
+              "draw": 2,
+              "final": 13.17408775465426,
+              "first_target": 172
+            }
+          ],
+          "random_mean": 12.731346081474271,
+          "random_min": 12.210567775405039,
+          "random_max": 13.17408775465426
+        }
+      ]
+    },
+    {
+      "tag": "TX39_2019_05_02_1",
+      "threshold": 0.0,
+      "seeds": [
+        {
+          "seed": 0,
+          "struct_final": 13.040911453961144,
+          "struct_first": 84,
+          "random": [
+            {
+              "draw": 0,
+              "final": 14.639442618940432,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 15.902332635506617,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 16.1836977725941,
+              "first_target": null
+            }
+          ],
+          "random_mean": 15.575157675680382,
+          "random_min": 14.639442618940432,
+          "random_max": 16.1836977725941
+        },
+        {
+          "seed": 1,
+          "struct_final": 12.181404726566154,
+          "struct_first": 37,
+          "random": [
+            {
+              "draw": 0,
+              "final": 14.173263652118589,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 15.02758641950703,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 14.862694828547392,
+              "first_target": null
+            }
+          ],
+          "random_mean": 14.687848300057668,
+          "random_min": 14.173263652118589,
+          "random_max": 15.02758641950703
+        },
+        {
+          "seed": 2,
+          "struct_final": 14.271923935106074,
+          "struct_first": null,
+          "random": [
+            {
+              "draw": 0,
+              "final": 15.941963374269605,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 16.01215141010984,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 16.505204659497434,
+              "first_target": null
+            }
+          ],
+          "random_mean": 16.153106481292294,
+          "random_min": 15.941963374269605,
+          "random_max": 16.505204659497434
+        },
+        {
+          "seed": 3,
+          "struct_final": 12.192292885585733,
+          "struct_first": 51,
+          "random": [
+            {
+              "draw": 0,
+              "final": 15.694493683003406,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 13.259715754426749,
+              "first_target": 155
+            },
+            {
+              "draw": 2,
+              "final": 14.585186798483079,
+              "first_target": null
+            }
+          ],
+          "random_mean": 14.513132078637744,
+          "random_min": 13.259715754426749,
+          "random_max": 15.694493683003406
+        },
+        {
+          "seed": 4,
+          "struct_final": 12.422110917233622,
+          "struct_first": 35,
+          "random": [
+            {
+              "draw": 0,
+              "final": 14.86568783025851,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 15.264118212324304,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 15.06469172476847,
+              "first_target": null
+            }
+          ],
+          "random_mean": 15.064832589117096,
+          "random_min": 14.86568783025851,
+          "random_max": 15.264118212324304
+        }
+      ]
+    },
+    {
+      "tag": "TX40_2019_05_02_1",
+      "threshold": 0.5,
+      "seeds": [
+        {
+          "seed": 0,
+          "struct_final": 15.088234820141974,
+          "struct_first": null,
+          "random": [
+            {
+              "draw": 0,
+              "final": 17.54449844339448,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 17.087737134847902,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 19.07065749062683,
+              "first_target": null
+            }
+          ],
+          "random_mean": 17.900964356289737,
+          "random_min": 17.087737134847902,
+          "random_max": 19.07065749062683
+        },
+        {
+          "seed": 1,
+          "struct_final": 13.888255722762997,
+          "struct_first": 135,
+          "random": [
+            {
+              "draw": 0,
+              "final": 16.87875400325175,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 17.209798054269047,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 16.50679790873749,
+              "first_target": null
+            }
+          ],
+          "random_mean": 16.86511665541943,
+          "random_min": 16.50679790873749,
+          "random_max": 17.209798054269047
+        },
+        {
+          "seed": 2,
+          "struct_final": 17.20602050066201,
+          "struct_first": null,
+          "random": [
+            {
+              "draw": 0,
+              "final": 19.323107636598202,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 19.260789183615767,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 19.483321963028466,
+              "first_target": null
+            }
+          ],
+          "random_mean": 19.355739594414143,
+          "random_min": 19.260789183615767,
+          "random_max": 19.483321963028466
+        },
+        {
+          "seed": 3,
+          "struct_final": 15.061276943794475,
+          "struct_first": null,
+          "random": [
+            {
+              "draw": 0,
+              "final": 17.841464577349832,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 17.530059948232708,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 17.902357671799376,
+              "first_target": null
+            }
+          ],
+          "random_mean": 17.757960732460642,
+          "random_min": 17.530059948232708,
+          "random_max": 17.902357671799376
+        },
+        {
+          "seed": 4,
+          "struct_final": 15.791040081020878,
+          "struct_first": null,
+          "random": [
+            {
+              "draw": 0,
+              "final": 18.523281001819466,
+              "first_target": null
+            },
+            {
+              "draw": 1,
+              "final": 17.988217799808886,
+              "first_target": null
+            },
+            {
+              "draw": 2,
+              "final": 17.629509136312738,
+              "first_target": null
+            }
+          ],
+          "random_mean": 18.04700264598036,
+          "random_min": 17.629509136312738,
+          "random_max": 18.523281001819466
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "tag": "GT2_2019_04_17_1",
+      "struct": 13.471405822216065,
+      "random_mean": 15.718291330887686,
+      "random_min": 15.225606038811065,
+      "delta": -2.2468855086716197,
+      "delta_vs_min": -1.7542002165949988
+    },
+    {
+      "tag": "GT3_2019_04_17_1",
+      "struct": 12.066848483218994,
+      "random_mean": 14.964306418227185,
+      "random_min": 14.423544313028582,
+      "delta": -2.8974579350081893,
+      "delta_vs_min": -2.3566958298095844
+    },
+    {
+      "tag": "TX38_2019_05_02_2",
+      "struct": 11.038565758340741,
+      "random_mean": 13.595844705332041,
+      "random_min": 13.068807375252584,
+      "delta": -2.5572789469912998,
+      "delta_vs_min": -2.030241616911839
+    },
+    {
+      "tag": "TX39_2019_05_02_1",
+      "struct": 12.821728783690546,
+      "random_mean": 15.198815424957036,
+      "random_min": 14.576014646002779,
+      "delta": -2.3770866412664917,
+      "delta_vs_min": -1.7542858623122317
+    },
+    {
+      "tag": "TX40_2019_05_02_1",
+      "struct": 15.406965613676466,
+      "random_mean": 17.98535679691286,
+      "random_min": 17.602978662349322,
+      "delta": -2.5783911832363957,
+      "delta_vs_min": -2.196013048672854
+    }
+  ],
+  "paired": {
+    "delta": {
+      "mean": -2.5314200430347986,
+      "ci95": [
+        -2.836551195596447,
+        -2.22628889047315
+      ]
+    },
+    "delta_vs_min": {
+      "mean": -2.0182873148603013,
+      "ci95": [
+        -2.3500677619335044,
+        -1.6865068677870982
+      ]
+    }
+  }
+}

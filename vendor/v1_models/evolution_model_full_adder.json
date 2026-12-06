@@ -1,0 +1,187 @@
+{
+    "metadata": {
+        "name": "SNN_Coordinate_Model",
+        "layers_count": 3,
+        "nodes_count": 7,
+        "synapses_count": 14
+    },
+    "nodes": [
+        {
+            "id": "L0_0",
+            "label": "Input_0",
+            "layer": 0,
+            "index": 0,
+            "type": "input",
+            "excitatory": true,
+            "threshold": 0.5
+        },
+        {
+            "id": "L0_1",
+            "label": "Input_1",
+            "layer": 0,
+            "index": 1,
+            "type": "input",
+            "excitatory": true,
+            "threshold": 0.5
+        },
+        {
+            "id": "L0_2",
+            "label": "Input_2",
+            "layer": 0,
+            "index": 2,
+            "type": "input",
+            "excitatory": true,
+            "threshold": 0.5
+        },
+        {
+            "id": "L1_0",
+            "label": "Hid_Sum_Exc_0",
+            "layer": 1,
+            "index": 0,
+            "type": "hidden",
+            "excitatory": true,
+            "threshold": 1.0
+        },
+        {
+            "id": "L1_1",
+            "label": "Hid_Sum_Inh_1",
+            "layer": 1,
+            "index": 1,
+            "type": "hidden",
+            "excitatory": false,
+            "threshold": 1.0
+        },
+        {
+            "id": "L2_0",
+            "label": "Output_0",
+            "layer": 2,
+            "index": 0,
+            "type": "output",
+            "excitatory": true,
+            "threshold": 0.5
+        },
+        {
+            "id": "L2_1",
+            "label": "Output_1",
+            "layer": 2,
+            "index": 1,
+            "type": "output",
+            "excitatory": true,
+            "threshold": 0.5
+        }
+    ],
+    "edges": [
+        {
+            "id": "e_L0_0_to_L2_0",
+            "source": "L0_0",
+            "target": "L2_0",
+            "weight": 0.69,
+            "delay": 2,
+            "sign": 1
+        },
+        {
+            "id": "e_L0_0_to_L2_1",
+            "source": "L0_0",
+            "target": "L2_1",
+            "weight": 0.4,
+            "delay": 2,
+            "sign": 1
+        },
+        {
+            "id": "e_L0_1_to_L2_0",
+            "source": "L0_1",
+            "target": "L2_0",
+            "weight": 0.62,
+            "delay": 2,
+            "sign": 1
+        },
+        {
+            "id": "e_L0_1_to_L2_1",
+            "source": "L0_1",
+            "target": "L2_1",
+            "weight": 0.45,
+            "delay": 2,
+            "sign": 1
+        },
+        {
+            "id": "e_L0_2_to_L2_0",
+            "source": "L0_2",
+            "target": "L2_0",
+            "weight": 0.5,
+            "delay": 2,
+            "sign": 1
+        },
+        {
+            "id": "e_L0_2_to_L2_1",
+            "source": "L0_2",
+            "target": "L2_1",
+            "weight": 0.42,
+            "delay": 2,
+            "sign": 1
+        },
+        {
+            "id": "e_L0_0_to_L1_0",
+            "source": "L0_0",
+            "target": "L1_0",
+            "weight": 0.48,
+            "delay": 1,
+            "sign": 1
+        },
+        {
+            "id": "e_L0_1_to_L1_0",
+            "source": "L0_1",
+            "target": "L1_0",
+            "weight": 0.38,
+            "delay": 1,
+            "sign": 1
+        },
+        {
+            "id": "e_L0_2_to_L1_0",
+            "source": "L0_2",
+            "target": "L1_0",
+            "weight": 0.38,
+            "delay": 1,
+            "sign": 1
+        },
+        {
+            "id": "e_L1_0_to_L2_0",
+            "source": "L1_0",
+            "target": "L2_0",
+            "weight": 0.94,
+            "delay": 1,
+            "sign": 1
+        },
+        {
+            "id": "e_L0_0_to_L1_1",
+            "source": "L0_0",
+            "target": "L1_1",
+            "weight": 0.71,
+            "delay": 1,
+            "sign": 1
+        },
+        {
+            "id": "e_L0_1_to_L1_1",
+            "source": "L0_1",
+            "target": "L1_1",
+            "weight": 0.71,
+            "delay": 1,
+            "sign": 1
+        },
+        {
+            "id": "e_L0_2_to_L1_1",
+            "source": "L0_2",
+            "target": "L1_1",
+            "weight": 0.69,
+            "delay": 1,
+            "sign": 1
+        },
+        {
+            "id": "e_L1_1_to_L2_0",
+            "source": "L1_1",
+            "target": "L2_0",
+            "weight": 1.6,
+            "delay": 1,
+            "sign": -1
+        }
+    ]
+}

@@ -1,0 +1,25 @@
+{
+ "animal": "GT1_2019_04_17_1",
+ "source": "result_part1.json by_animal_test (mean of seeds 0-9); seed counts from result_part1.csv",
+ "differences": {
+  "S1 - C1": {
+   "mae_a": 12.741916796881576,
+   "mae_b": 15.839015874246517,
+   "difference_deg": -3.097099077364941,
+   "seeds_negative_of_10": 10
+  },
+  "S3 - C3": {
+   "mae_a": 11.668342258955656,
+   "mae_b": 15.125615914179653,
+   "difference_deg": -3.4572736552239967,
+   "seeds_negative_of_10": 10
+  },
+  "S16 - D16": {
+   "mae_a": 12.639912586625984,
+   "mae_b": 17.33585474218547,
+   "difference_deg": -4.695942155559488,
+   "seeds_negative_of_10": 10
+  }
+ },
+ "verdict": "方向一致"
+}

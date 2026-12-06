@@ -1,0 +1,103 @@
+{
+  "config": {
+    "constructor": "pls_smooth",
+    "K": 3,
+    "L": 5,
+    "B": 15
+  },
+  "label_rule": "code of per-pattern conditional mean velocity",
+  "legal_space": 216,
+  "domain_size": 216,
+  "dont_cares": 32552,
+  "n_pat_train": 215,
+  "val_rmse": {
+    "x": 124.91,
+    "y": 133.23,
+    "all": 182.62
+  },
+  "unseen_val_rows": 0,
+  "per_output_bit": [
+    {
+      "bit": 0,
+      "maximal_cubes": 33,
+      "cubes": 26,
+      "cube_fan_in": 208,
+      "covers_on_set": true,
+      "spurious_off_points": 0,
+      "uncovered": 0
+    },
+    {
+      "bit": 1,
+      "maximal_cubes": 40,
+      "cubes": 19,
+      "cube_fan_in": 152,
+      "covers_on_set": true,
+      "spurious_off_points": 0,
+      "uncovered": 0
+    },
+    {
+      "bit": 2,
+      "maximal_cubes": 33,
+      "cubes": 17,
+      "cube_fan_in": 136,
+      "covers_on_set": true,
+      "spurious_off_points": 0,
+      "uncovered": 0
+    },
+    {
+      "bit": 3,
+      "maximal_cubes": 4,
+      "cubes": 3,
+      "cube_fan_in": 24,
+      "covers_on_set": true,
+      "spurious_off_points": 0,
+      "uncovered": 0
+    },
+    {
+      "bit": 4,
+      "maximal_cubes": 27,
+      "cubes": 14,
+      "cube_fan_in": 112,
+      "covers_on_set": true,
+      "spurious_off_points": 0,
+      "uncovered": 0
+    },
+    {
+      "bit": 5,
+      "maximal_cubes": 12,
+      "cubes": 4,
+      "cube_fan_in": 32,
+      "covers_on_set": true,
+      "spurious_off_points": 0,
+      "uncovered": 0
+    },
+    {
+      "bit": 6,
+      "maximal_cubes": 7,
+      "cubes": 5,
+      "cube_fan_in": 40,
+      "covers_on_set": true,
+      "spurious_off_points": 0,
+      "uncovered": 0
+    },
+    {
+      "bit": 7,
+      "maximal_cubes": 24,
+      "cubes": 17,
+      "cube_fan_in": 136,
+      "covers_on_set": true,
+      "spurious_off_points": 0,
+      "uncovered": 0
+    }
+  ],
+  "total": {
+    "unique_cubes": 61,
+    "gates": 69,
+    "synapses": 593,
+    "depth": 3
+  },
+  "validation": {
+    "all_bits_cover_on_set": true,
+    "any_spurious": false
+  }
+}

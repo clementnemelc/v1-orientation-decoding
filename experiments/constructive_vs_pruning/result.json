@@ -1,0 +1,3056 @@
+{
+ "chosen": {
+  "32": {
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1
+  },
+  "64": {
+   "lr": 0.01,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.1
+  },
+  "128": {
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1
+  }
+ },
+ "epochs": 2000,
+ "tune_epochs": 500,
+ "points": [
+  {
+   "width": 32,
+   "sparsity": 0.0,
+   "accuracy_mean": 0.9137037037037038,
+   "accuracy_std": 0.011080203927149347,
+   "surrogate_mean": 0.9274074074074073,
+   "synapses_mean": 3008.0,
+   "neurons_mean": 106.0,
+   "ticks": 3,
+   "diff_local_rule": -0.021851851851851834,
+   "ci_low_local_rule": -0.03597010628508372,
+   "ci_high_local_rule": -0.007733597418619948,
+   "diff_logistic": -0.03518518518518517,
+   "ci_low_logistic": -0.04679647377930124,
+   "ci_high_logistic": -0.023573896591069093
+  },
+  {
+   "width": 32,
+   "sparsity": 0.5,
+   "accuracy_mean": 0.9122222222222222,
+   "accuracy_std": 0.011900940009673797,
+   "surrogate_mean": 0.9255555555555557,
+   "synapses_mean": 1504.0,
+   "neurons_mean": 106.0,
+   "ticks": 3,
+   "diff_local_rule": -0.023333333333333296,
+   "ci_low_local_rule": -0.04212643920745716,
+   "ci_high_local_rule": -0.004540227459209435,
+   "diff_logistic": -0.036666666666666625,
+   "ci_low_logistic": -0.04961279656496537,
+   "ci_high_logistic": -0.023720536768367884
+  },
+  {
+   "width": 32,
+   "sparsity": 0.7,
+   "accuracy_mean": 0.894074074074074,
+   "accuracy_std": 0.011064717960214578,
+   "surrogate_mean": 0.9222222222222222,
+   "synapses_mean": 901.8,
+   "neurons_mean": 105.8,
+   "ticks": 3,
+   "diff_local_rule": -0.04148148148148147,
+   "ci_low_local_rule": -0.05787009393042816,
+   "ci_high_local_rule": -0.025092869032534784,
+   "diff_logistic": -0.0548148148148148,
+   "ci_low_logistic": -0.06941178941335882,
+   "ci_high_logistic": -0.04021784021627079
+  },
+  {
+   "width": 32,
+   "sparsity": 0.8,
+   "accuracy_mean": 0.8792592592592593,
+   "accuracy_std": 0.004421235698634567,
+   "surrogate_mean": 0.9088888888888889,
+   "synapses_mean": 598.6,
+   "neurons_mean": 104.4,
+   "ticks": 3,
+   "diff_local_rule": -0.05629629629629627,
+   "ci_low_local_rule": -0.0745180491153163,
+   "ci_high_local_rule": -0.038074543477276235,
+   "diff_logistic": -0.0696296296296296,
+   "ci_low_logistic": -0.07562567327669886,
+   "ci_high_logistic": -0.06363358598256033
+  },
+  {
+   "width": 32,
+   "sparsity": 0.9,
+   "accuracy_mean": 0.7570370370370371,
+   "accuracy_std": 0.009920811285910295,
+   "surrogate_mean": 0.8622222222222223,
+   "synapses_mean": 290.6,
+   "neurons_mean": 101.6,
+   "ticks": 3,
+   "diff_local_rule": -0.17851851851851847,
+   "ci_low_local_rule": -0.20148929097688797,
+   "ci_high_local_rule": -0.15554774606014896,
+   "diff_logistic": -0.1918518518518518,
+   "ci_low_logistic": -0.20732787712253242,
+   "ci_high_logistic": -0.17637582658117118
+  },
+  {
+   "width": 32,
+   "sparsity": 0.95,
+   "accuracy_mean": 0.4537037037037037,
+   "accuracy_std": 0.08634476464351679,
+   "surrogate_mean": 0.7274074074074074,
+   "synapses_mean": 136.6,
+   "neurons_mean": 97.0,
+   "ticks": 3,
+   "diff_local_rule": -0.4818518518518518,
+   "ci_low_local_rule": -0.5953093119544439,
+   "ci_high_local_rule": -0.3683943917492597,
+   "diff_logistic": -0.4951851851851852,
+   "ci_low_logistic": -0.6053827300856764,
+   "ci_high_logistic": -0.38498764028469395
+  },
+  {
+   "width": 64,
+   "sparsity": 0.0,
+   "accuracy_mean": 0.9225925925925926,
+   "accuracy_std": 0.01621824744134173,
+   "surrogate_mean": 0.9296296296296296,
+   "synapses_mean": 5376.0,
+   "neurons_mean": 138.0,
+   "ticks": 3,
+   "diff_local_rule": -0.012962962962962954,
+   "ci_low_local_rule": -0.028642628901952676,
+   "ci_high_local_rule": 0.0027167029760267677,
+   "diff_logistic": -0.026296296296296283,
+   "ci_low_logistic": -0.04345711198014455,
+   "ci_high_logistic": -0.009135480612448017
+  },
+  {
+   "width": 64,
+   "sparsity": 0.5,
+   "accuracy_mean": 0.9229629629629631,
+   "accuracy_std": 0.011157311356586704,
+   "surrogate_mean": 0.9274074074074073,
+   "synapses_mean": 2677.0,
+   "neurons_mean": 134.2,
+   "ticks": 3,
+   "diff_local_rule": -0.0125925925925926,
+   "ci_low_local_rule": -0.02652234384994933,
+   "ci_high_local_rule": 0.0013371586647641306,
+   "diff_logistic": -0.02592592592592593,
+   "ci_low_logistic": -0.03862465474278215,
+   "ci_high_logistic": -0.013227197109069708
+  },
+  {
+   "width": 64,
+   "sparsity": 0.7,
+   "accuracy_mean": 0.9155555555555555,
+   "accuracy_std": 0.009938079899999083,
+   "surrogate_mean": 0.9248148148148149,
+   "synapses_mean": 1592.0,
+   "neurons_mean": 129.2,
+   "ticks": 3,
+   "diff_local_rule": -0.019999999999999973,
+   "ci_low_local_rule": -0.03791449931433245,
+   "ci_high_local_rule": -0.0020855006856674956,
+   "diff_logistic": -0.033333333333333305,
+   "ci_low_logistic": -0.045170104893412125,
+   "ci_high_logistic": -0.021496561773254486
+  },
+  {
+   "width": 64,
+   "sparsity": 0.8,
+   "accuracy_mean": 0.9051851851851852,
+   "accuracy_std": 0.008526566246830587,
+   "surrogate_mean": 0.9148148148148147,
+   "synapses_mean": 1047.0,
+   "neurons_mean": 125.6,
+   "ticks": 3,
+   "diff_local_rule": -0.03037037037037036,
+   "ci_low_local_rule": -0.045674625335219265,
+   "ci_high_local_rule": -0.015066115405521451,
+   "diff_logistic": -0.04370370370370369,
+   "ci_low_logistic": -0.053805276169813766,
+   "ci_high_logistic": -0.03360213123759361
+  },
+  {
+   "width": 64,
+   "sparsity": 0.9,
+   "accuracy_mean": 0.8240740740740741,
+   "accuracy_std": 0.019598157859737692,
+   "surrogate_mean": 0.882962962962963,
+   "synapses_mean": 511.6,
+   "neurons_mean": 121.2,
+   "ticks": 3,
+   "diff_local_rule": -0.11148148148148147,
+   "ci_low_local_rule": -0.1426463218964279,
+   "ci_high_local_rule": -0.08031664106653505,
+   "diff_logistic": -0.1248148148148148,
+   "ci_low_logistic": -0.1481849104684044,
+   "ci_high_logistic": -0.10144471916122519
+  },
+  {
+   "width": 64,
+   "sparsity": 0.95,
+   "accuracy_mean": 0.5325925925925925,
+   "accuracy_std": 0.07004799452055116,
+   "surrogate_mean": 0.828888888888889,
+   "synapses_mean": 227.2,
+   "neurons_mean": 111.8,
+   "ticks": 3,
+   "diff_local_rule": -0.402962962962963,
+   "ci_low_local_rule": -0.49710556586007576,
+   "ci_high_local_rule": -0.3088203600658503,
+   "diff_logistic": -0.4162962962962963,
+   "ci_low_logistic": -0.5043417502107593,
+   "ci_high_logistic": -0.3282508423818332
+  },
+  {
+   "width": 128,
+   "sparsity": 0.0,
+   "accuracy_mean": 0.9270370370370371,
+   "accuracy_std": 0.008646383355502758,
+   "surrogate_mean": 0.9322222222222221,
+   "synapses_mean": 10112.0,
+   "neurons_mean": 202.0,
+   "ticks": 3,
+   "diff_local_rule": -0.008518518518518503,
+   "ci_low_local_rule": -0.030609305086947404,
+   "ci_high_local_rule": 0.013572268049910399,
+   "diff_logistic": -0.021851851851851834,
+   "ci_low_logistic": -0.03578160310920849,
+   "ci_high_logistic": -0.007922100594495175
+  },
+  {
+   "width": 128,
+   "sparsity": 0.5,
+   "accuracy_mean": 0.9277777777777777,
+   "accuracy_std": 0.012559870339120873,
+   "surrogate_mean": 0.9329629629629629,
+   "synapses_mean": 5041.8,
+   "neurons_mean": 200.0,
+   "ticks": 3,
+   "diff_local_rule": -0.007777777777777772,
+   "ci_low_local_rule": -0.027915391739652132,
+   "ci_high_local_rule": 0.012359836184096588,
+   "diff_logistic": -0.0211111111111111,
+   "ci_low_logistic": -0.038210197042094524,
+   "ci_high_logistic": -0.004012025180127679
+  },
+  {
+   "width": 128,
+   "sparsity": 0.7,
+   "accuracy_mean": 0.9196296296296296,
+   "accuracy_std": 0.012394963356060362,
+   "surrogate_mean": 0.9307407407407406,
+   "synapses_mean": 2999.0,
+   "neurons_mean": 193.2,
+   "ticks": 3,
+   "diff_local_rule": -0.0159259259259259,
+   "ci_low_local_rule": -0.035205080780840406,
+   "ci_high_local_rule": 0.0033532289289886115,
+   "diff_logistic": -0.029259259259259228,
+   "ci_low_logistic": -0.04428459782415272,
+   "ci_high_logistic": -0.014233920694365734
+  },
+  {
+   "width": 128,
+   "sparsity": 0.8,
+   "accuracy_mean": 0.914074074074074,
+   "accuracy_std": 0.005171940756951487,
+   "surrogate_mean": 0.931111111111111,
+   "synapses_mean": 1910.4,
+   "neurons_mean": 175.6,
+   "ticks": 3,
+   "diff_local_rule": -0.02148148148148148,
+   "ci_low_local_rule": -0.04381032219279388,
+   "ci_high_local_rule": 0.0008473592298309206,
+   "diff_logistic": -0.03481481481481481,
+   "ci_low_logistic": -0.045770089160848085,
+   "ci_high_logistic": -0.023859540468781543
+  },
+  {
+   "width": 128,
+   "sparsity": 0.9,
+   "accuracy_mean": 0.867037037037037,
+   "accuracy_std": 0.006057565642146723,
+   "surrogate_mean": 0.9196296296296296,
+   "synapses_mean": 890.8,
+   "neurons_mean": 152.6,
+   "ticks": 3,
+   "diff_local_rule": -0.0685185185185185,
+   "ci_low_local_rule": -0.08182712956599372,
+   "ci_high_local_rule": -0.05520990747104329,
+   "diff_logistic": -0.08185185185185184,
+   "ci_low_logistic": -0.0890132232324967,
+   "ci_high_logistic": -0.07469048047120698
+  },
+  {
+   "width": 128,
+   "sparsity": 0.95,
+   "accuracy_mean": 0.7455555555555555,
+   "accuracy_std": 0.03810047362612411,
+   "surrogate_mean": 0.8837037037037037,
+   "synapses_mean": 385.2,
+   "neurons_mean": 128.0,
+   "ticks": 3,
+   "diff_local_rule": -0.18999999999999997,
+   "ci_low_local_rule": -0.22794321702422293,
+   "ci_high_local_rule": -0.15205678297577702,
+   "diff_logistic": -0.2033333333333333,
+   "ci_low_logistic": -0.24852064077017233,
+   "ci_high_logistic": -0.1581460258964943
+  }
+ ],
+ "verdicts": {
+  "local_rule": {
+   "constructive_accuracy_mean": 0.9355555555555556,
+   "constructive_accuracy_std": 0.015124086658589218,
+   "constructive_synapses": 4608,
+   "constructive_neurons": 362,
+   "constructive_ticks": 3,
+   "matched_point": null,
+   "verdict": "no pruned point qualifies",
+   "matched_point_two_sided": null,
+   "verdict_two_sided": "no pruned point qualifies"
+  },
+  "logistic": {
+   "constructive_accuracy_mean": 0.9488888888888889,
+   "constructive_accuracy_std": 0.005171940756951448,
+   "constructive_synapses": 4016.0,
+   "constructive_neurons": 325.0,
+   "constructive_ticks": 3,
+   "matched_point": null,
+   "verdict": "no pruned point qualifies",
+   "matched_point_two_sided": null,
+   "verdict_two_sided": "no pruned point qualifies"
+  }
+ },
+ "logistic_binary_pixels": {
+  "accuracy_mean": 0.9133333333333333,
+  "parameters": 650
+ },
+ "constructive_logistic_per_seed": [
+  {
+   "seed": 0,
+   "engine_accuracy": 0.95,
+   "synapses": 4032,
+   "neurons": 326,
+   "ticks": 3
+  },
+  {
+   "seed": 1,
+   "engine_accuracy": 0.9444444444444444,
+   "synapses": 4000,
+   "neurons": 324,
+   "ticks": 3
+  },
+  {
+   "seed": 2,
+   "engine_accuracy": 0.9462962962962963,
+   "synapses": 4016,
+   "neurons": 325,
+   "ticks": 3
+  },
+  {
+   "seed": 3,
+   "engine_accuracy": 0.9462962962962963,
+   "synapses": 4016,
+   "neurons": 325,
+   "ticks": 3
+  },
+  {
+   "seed": 4,
+   "engine_accuracy": 0.9574074074074074,
+   "synapses": 4016,
+   "neurons": 325,
+   "ticks": 3
+  }
+ ],
+ "tuning": [
+  {
+   "id": "r2_w32_lr0.003_b0.5_ws0.1_s0_val",
+   "width": 32,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9166666666666666,
+     "surrogate_accuracy": 0.9365079365079365,
+     "synapses": 3008,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.0063439851656378315
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9206349206349206,
+     "surrogate_accuracy": 0.9285714285714286,
+     "synapses": 1504,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.005345711067917868
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.8849206349206349,
+     "surrogate_accuracy": 0.9246031746031746,
+     "synapses": 894,
+     "neurons": 104,
+     "ticks": 3,
+     "train_loss": 0.00843147612800928
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.8849206349206349,
+     "surrogate_accuracy": 0.9206349206349206,
+     "synapses": 595,
+     "neurons": 103,
+     "ticks": 3,
+     "train_loss": 0.016922303364474454
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.7103174603174603,
+     "surrogate_accuracy": 0.8412698412698413,
+     "synapses": 295,
+     "neurons": 101,
+     "ticks": 3,
+     "train_loss": 0.21274932899296206
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.5198412698412699,
+     "surrogate_accuracy": 0.7738095238095238,
+     "synapses": 134,
+     "neurons": 95,
+     "ticks": 3,
+     "train_loss": 0.4683903898728868
+    }
+   ],
+   "seconds": 384.8
+  },
+  {
+   "id": "r2_w32_lr0.01_b0.5_ws0.6_s0_val",
+   "width": 32,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.01,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.6,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.8928571428571429,
+     "surrogate_accuracy": 0.9047619047619048,
+     "synapses": 3008,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.011263242638467213
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.8809523809523809,
+     "surrogate_accuracy": 0.9087301587301587,
+     "synapses": 1504,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.01110589944701947
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.873015873015873,
+     "surrogate_accuracy": 0.9047619047619048,
+     "synapses": 902,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.007826402486426359
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.8412698412698413,
+     "surrogate_accuracy": 0.8928571428571429,
+     "synapses": 580,
+     "neurons": 103,
+     "ticks": 3,
+     "train_loss": 0.016796789061769398
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.5476190476190477,
+     "surrogate_accuracy": 0.8174603174603174,
+     "synapses": 278,
+     "neurons": 99,
+     "ticks": 3,
+     "train_loss": 0.1707612967391502
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.3492063492063492,
+     "surrogate_accuracy": 0.6746031746031746,
+     "synapses": 133,
+     "neurons": 96,
+     "ticks": 3,
+     "train_loss": 0.4639290534538673
+    }
+   ],
+   "seconds": 388.4
+  },
+  {
+   "id": "r2_w32_lr0.003_b0.5_ws0.6_s0_val",
+   "width": 32,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.6,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.8888888888888888,
+     "surrogate_accuracy": 0.9246031746031746,
+     "synapses": 3008,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.011491093392812153
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9047619047619048,
+     "surrogate_accuracy": 0.9206349206349206,
+     "synapses": 1504,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.007941426599671765
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9007936507936508,
+     "surrogate_accuracy": 0.9206349206349206,
+     "synapses": 902,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.008728718482024028
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.8373015873015873,
+     "surrogate_accuracy": 0.8849206349206349,
+     "synapses": 602,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.025743353563203085
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.6944444444444444,
+     "surrogate_accuracy": 0.8412698412698413,
+     "synapses": 290,
+     "neurons": 103,
+     "ticks": 3,
+     "train_loss": 0.2262844751658678
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.5515873015873016,
+     "surrogate_accuracy": 0.6706349206349206,
+     "synapses": 127,
+     "neurons": 93,
+     "ticks": 3,
+     "train_loss": 0.4505707916240216
+    }
+   ],
+   "seconds": 390.6
+  },
+  {
+   "id": "r2_w32_lr0.003_b0.5-0.2_ws0.1_s0_val",
+   "width": 32,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.003,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9206349206349206,
+     "surrogate_accuracy": 0.9246031746031746,
+     "synapses": 3008,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.004975189968481596
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9087301587301587,
+     "surrogate_accuracy": 0.9325396825396826,
+     "synapses": 1504,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.004975130873553371
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.8968253968253969,
+     "surrogate_accuracy": 0.9087301587301587,
+     "synapses": 902,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.004990521652370756
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.8849206349206349,
+     "surrogate_accuracy": 0.8968253968253969,
+     "synapses": 599,
+     "neurons": 104,
+     "ticks": 3,
+     "train_loss": 0.004148900288783633
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.6626984126984127,
+     "surrogate_accuracy": 0.8253968253968254,
+     "synapses": 295,
+     "neurons": 102,
+     "ticks": 3,
+     "train_loss": 0.1975780592733557
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.5357142857142857,
+     "surrogate_accuracy": 0.7817460317460317,
+     "synapses": 128,
+     "neurons": 93,
+     "ticks": 3,
+     "train_loss": 0.3998361297721225
+    }
+   ],
+   "seconds": 397.4
+  },
+  {
+   "id": "r2_w32_lr0.01_b0.5_ws0.1_s0_val",
+   "width": 32,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.01,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9285714285714286,
+     "surrogate_accuracy": 0.9444444444444444,
+     "synapses": 3008,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.0032146584011100805
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9166666666666666,
+     "surrogate_accuracy": 0.9246031746031746,
+     "synapses": 1501,
+     "neurons": 105,
+     "ticks": 3,
+     "train_loss": 0.0030134275726434365
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9047619047619048,
+     "surrogate_accuracy": 0.9325396825396826,
+     "synapses": 901,
+     "neurons": 105,
+     "ticks": 3,
+     "train_loss": 0.0021435317420857424
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.8888888888888888,
+     "surrogate_accuracy": 0.9126984126984127,
+     "synapses": 601,
+     "neurons": 105,
+     "ticks": 3,
+     "train_loss": 0.004209434062821324
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.6587301587301587,
+     "surrogate_accuracy": 0.8650793650793651,
+     "synapses": 284,
+     "neurons": 99,
+     "ticks": 3,
+     "train_loss": 0.1437286367156669
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.4087301587301587,
+     "surrogate_accuracy": 0.7777777777777778,
+     "synapses": 134,
+     "neurons": 96,
+     "ticks": 3,
+     "train_loss": 0.3986470290379768
+    }
+   ],
+   "seconds": 396.0
+  },
+  {
+   "id": "r2_w32_lr0.01_b0.5-0.2_ws0.1_s0_val",
+   "width": 32,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.01,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9126984126984127,
+     "surrogate_accuracy": 0.9246031746031746,
+     "synapses": 3008,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.0029850798559225874
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9126984126984127,
+     "surrogate_accuracy": 0.9246031746031746,
+     "synapses": 1503,
+     "neurons": 105,
+     "ticks": 3,
+     "train_loss": 0.0029850747209967878
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.8809523809523809,
+     "surrogate_accuracy": 0.8928571428571429,
+     "synapses": 895,
+     "neurons": 104,
+     "ticks": 3,
+     "train_loss": 0.00298510708202559
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.8650793650793651,
+     "surrogate_accuracy": 0.8849206349206349,
+     "synapses": 590,
+     "neurons": 102,
+     "ticks": 3,
+     "train_loss": 0.003999062521865936
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.6309523809523809,
+     "surrogate_accuracy": 0.8492063492063492,
+     "synapses": 294,
+     "neurons": 100,
+     "ticks": 3,
+     "train_loss": 0.14358156949093126
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.32936507936507936,
+     "surrogate_accuracy": 0.7103174603174603,
+     "synapses": 140,
+     "neurons": 96,
+     "ticks": 3,
+     "train_loss": 0.48041388281522845
+    }
+   ],
+   "seconds": 396.3
+  },
+  {
+   "id": "r2_w32_lr0.003_b0.5-0.2_ws0.6_s0_val",
+   "width": 32,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.003,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.6,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.8928571428571429,
+     "surrogate_accuracy": 0.9166666666666666,
+     "synapses": 3008,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.008957754411237025
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9087301587301587,
+     "surrogate_accuracy": 0.9246031746031746,
+     "synapses": 1504,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.006011241372416306
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9126984126984127,
+     "surrogate_accuracy": 0.9166666666666666,
+     "synapses": 902,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.007074847310286014
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.8611111111111112,
+     "surrogate_accuracy": 0.8690476190476191,
+     "synapses": 590,
+     "neurons": 104,
+     "ticks": 3,
+     "train_loss": 0.014831827659860216
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.6785714285714286,
+     "surrogate_accuracy": 0.8174603174603174,
+     "synapses": 279,
+     "neurons": 99,
+     "ticks": 3,
+     "train_loss": 0.21707589130698995
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.4007936507936508,
+     "surrogate_accuracy": 0.5476190476190477,
+     "synapses": 121,
+     "neurons": 93,
+     "ticks": 3,
+     "train_loss": 0.525325685867105
+    }
+   ],
+   "seconds": 406.9
+  },
+  {
+   "id": "r2_w32_lr0.01_b0.5-0.2_ws0.6_s0_val",
+   "width": 32,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.01,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.6,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9047619047619048,
+     "surrogate_accuracy": 0.9087301587301587,
+     "synapses": 3008,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.009950302150792102
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.8928571428571429,
+     "surrogate_accuracy": 0.9047619047619048,
+     "synapses": 1504,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.009925430327523969
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.8888888888888888,
+     "surrogate_accuracy": 0.8968253968253969,
+     "synapses": 902,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.008955788991278059
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.8611111111111112,
+     "surrogate_accuracy": 0.876984126984127,
+     "synapses": 593,
+     "neurons": 105,
+     "ticks": 3,
+     "train_loss": 0.012049645400485356
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.753968253968254,
+     "surrogate_accuracy": 0.8571428571428571,
+     "synapses": 279,
+     "neurons": 100,
+     "ticks": 3,
+     "train_loss": 0.15506951035926808
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.40476190476190477,
+     "surrogate_accuracy": 0.6111111111111112,
+     "synapses": 137,
+     "neurons": 98,
+     "ticks": 3,
+     "train_loss": 0.5164691819948126
+    }
+   ],
+   "seconds": 410.9
+  },
+  {
+   "id": "r2_w64_lr0.003_b0.5_ws0.1_s0_val",
+   "width": 64,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9206349206349206,
+     "surrogate_accuracy": 0.9285714285714286,
+     "synapses": 5376,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.0057584343247739905
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9166666666666666,
+     "surrogate_accuracy": 0.9285714285714286,
+     "synapses": 2688,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.005096872616853509
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9047619047619048,
+     "surrogate_accuracy": 0.9285714285714286,
+     "synapses": 1606,
+     "neurons": 135,
+     "ticks": 3,
+     "train_loss": 0.004859433320083054
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.8888888888888888,
+     "surrogate_accuracy": 0.9206349206349206,
+     "synapses": 1056,
+     "neurons": 131,
+     "ticks": 3,
+     "train_loss": 0.008194075846449803
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.8055555555555556,
+     "surrogate_accuracy": 0.876984126984127,
+     "synapses": 524,
+     "neurons": 127,
+     "ticks": 3,
+     "train_loss": 0.10122556137266242
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.5634920634920635,
+     "surrogate_accuracy": 0.7817460317460317,
+     "synapses": 235,
+     "neurons": 113,
+     "ticks": 3,
+     "train_loss": 0.30750970041368053
+    }
+   ],
+   "seconds": 408.0
+  },
+  {
+   "id": "r2_w64_lr0.003_b0.5-0.2_ws0.1_s0_val",
+   "width": 64,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.003,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9246031746031746,
+     "surrogate_accuracy": 0.9325396825396826,
+     "synapses": 5376,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.004975182958303309
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9047619047619048,
+     "surrogate_accuracy": 0.9246031746031746,
+     "synapses": 2688,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.003980122886669899
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9047619047619048,
+     "surrogate_accuracy": 0.9206349206349206,
+     "synapses": 1596,
+     "neurons": 134,
+     "ticks": 3,
+     "train_loss": 0.0039811271954136055
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9166666666666666,
+     "surrogate_accuracy": 0.9365079365079365,
+     "synapses": 1056,
+     "neurons": 130,
+     "ticks": 3,
+     "train_loss": 0.004009849153818826
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.8531746031746031,
+     "surrogate_accuracy": 0.8928571428571429,
+     "synapses": 509,
+     "neurons": 120,
+     "ticks": 3,
+     "train_loss": 0.07052365113166642
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.6507936507936508,
+     "surrogate_accuracy": 0.7857142857142857,
+     "synapses": 227,
+     "neurons": 110,
+     "ticks": 3,
+     "train_loss": 0.33558350484109617
+    }
+   ],
+   "seconds": 411.7
+  },
+  {
+   "id": "r2_w64_lr0.003_b0.5_ws0.6_s0_val",
+   "width": 64,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.6,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.8928571428571429,
+     "surrogate_accuracy": 0.9126984126984127,
+     "synapses": 5376,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.00606888015662664
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9087301587301587,
+     "surrogate_accuracy": 0.9285714285714286,
+     "synapses": 2688,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.005677938557867062
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.8888888888888888,
+     "surrogate_accuracy": 0.9206349206349206,
+     "synapses": 1613,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.005402950428093234
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.8809523809523809,
+     "surrogate_accuracy": 0.9007936507936508,
+     "synapses": 1075,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.006413798311710839
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.7182539682539683,
+     "surrogate_accuracy": 0.8849206349206349,
+     "synapses": 520,
+     "neurons": 134,
+     "ticks": 3,
+     "train_loss": 0.10152786615281968
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.5357142857142857,
+     "surrogate_accuracy": 0.8412698412698413,
+     "synapses": 239,
+     "neurons": 123,
+     "ticks": 3,
+     "train_loss": 0.24845544987253343
+    }
+   ],
+   "seconds": 424.5
+  },
+  {
+   "id": "r2_w64_lr0.003_b0.5-0.2_ws0.6_s0_val",
+   "width": 64,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.003,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.6,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9047619047619048,
+     "surrogate_accuracy": 0.9087301587301587,
+     "synapses": 5376,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.0049753525930136405
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.8968253968253969,
+     "surrogate_accuracy": 0.9206349206349206,
+     "synapses": 2688,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.003981107070154798
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.8968253968253969,
+     "surrogate_accuracy": 0.9007936507936508,
+     "synapses": 1613,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.0029962599634634902
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9047619047619048,
+     "surrogate_accuracy": 0.9126984126984127,
+     "synapses": 1075,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.0030352245626961327
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.7341269841269841,
+     "surrogate_accuracy": 0.8571428571428571,
+     "synapses": 519,
+     "neurons": 133,
+     "ticks": 3,
+     "train_loss": 0.1064531382874413
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.4603174603174603,
+     "surrogate_accuracy": 0.746031746031746,
+     "synapses": 236,
+     "neurons": 121,
+     "ticks": 3,
+     "train_loss": 0.36854414873732894
+    }
+   ],
+   "seconds": 423.4
+  },
+  {
+   "id": "r2_w64_lr0.01_b0.5_ws0.6_s0_val",
+   "width": 64,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.01,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.6,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.6309523809523809,
+     "surrogate_accuracy": 0.6428571428571429,
+     "synapses": 5376,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.3036409378813222
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9246031746031746,
+     "surrogate_accuracy": 0.9325396825396826,
+     "synapses": 2688,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.004830092151836991
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9047619047619048,
+     "surrogate_accuracy": 0.9325396825396826,
+     "synapses": 1613,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.004169248048146698
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9047619047619048,
+     "surrogate_accuracy": 0.9246031746031746,
+     "synapses": 1075,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.004241797662287828
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.7976190476190477,
+     "surrogate_accuracy": 0.8888888888888888,
+     "synapses": 515,
+     "neurons": 133,
+     "ticks": 3,
+     "train_loss": 0.06320347835582499
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.5158730158730159,
+     "surrogate_accuracy": 0.8333333333333334,
+     "synapses": 237,
+     "neurons": 121,
+     "ticks": 3,
+     "train_loss": 0.2571637869179432
+    }
+   ],
+   "seconds": 381.1
+  },
+  {
+   "id": "r2_w64_lr0.01_b0.5_ws0.1_s0_val",
+   "width": 64,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.01,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9246031746031746,
+     "surrogate_accuracy": 0.9404761904761905,
+     "synapses": 5376,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.0040998656635265395
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9206349206349206,
+     "surrogate_accuracy": 0.9365079365079365,
+     "synapses": 2680,
+     "neurons": 133,
+     "ticks": 3,
+     "train_loss": 0.00299085199929995
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9126984126984127,
+     "surrogate_accuracy": 0.9365079365079365,
+     "synapses": 1596,
+     "neurons": 129,
+     "ticks": 3,
+     "train_loss": 0.0030416495553633686
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.8928571428571429,
+     "surrogate_accuracy": 0.9285714285714286,
+     "synapses": 1050,
+     "neurons": 126,
+     "ticks": 3,
+     "train_loss": 0.003748510698858022
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.8412698412698413,
+     "surrogate_accuracy": 0.9126984126984127,
+     "synapses": 518,
+     "neurons": 123,
+     "ticks": 3,
+     "train_loss": 0.040240791148827636
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.5753968253968254,
+     "surrogate_accuracy": 0.8650793650793651,
+     "synapses": 234,
+     "neurons": 114,
+     "ticks": 3,
+     "train_loss": 0.2350744209073088
+    }
+   ],
+   "seconds": 378.3
+  },
+  {
+   "id": "r2_w64_lr0.01_b0.5-0.2_ws0.6_s0_val",
+   "width": 64,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.01,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.6,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.626984126984127,
+     "surrogate_accuracy": 0.6309523809523809,
+     "synapses": 5376,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.304477891710415
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9047619047619048,
+     "surrogate_accuracy": 0.9166666666666666,
+     "synapses": 2688,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.005970184268417742
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9484126984126984,
+     "surrogate_accuracy": 0.9444444444444444,
+     "synapses": 1593,
+     "neurons": 137,
+     "ticks": 3,
+     "train_loss": 0.005970170180212126
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9166666666666666,
+     "surrogate_accuracy": 0.9246031746031746,
+     "synapses": 1059,
+     "neurons": 137,
+     "ticks": 3,
+     "train_loss": 0.005971404518913722
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.7857142857142857,
+     "surrogate_accuracy": 0.876984126984127,
+     "synapses": 514,
+     "neurons": 133,
+     "ticks": 3,
+     "train_loss": 0.056031126362959024
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.4444444444444444,
+     "surrogate_accuracy": 0.8015873015873016,
+     "synapses": 231,
+     "neurons": 120,
+     "ticks": 3,
+     "train_loss": 0.2957949879663455
+    }
+   ],
+   "seconds": 382.7
+  },
+  {
+   "id": "r2_w64_lr0.01_b0.5-0.2_ws0.1_s0_val",
+   "width": 64,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.01,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9166666666666666,
+     "surrogate_accuracy": 0.9126984126984127,
+     "synapses": 5376,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.002985200235135192
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9206349206349206,
+     "surrogate_accuracy": 0.9285714285714286,
+     "synapses": 2651,
+     "neurons": 133,
+     "ticks": 3,
+     "train_loss": 0.0029850746404899414
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9246031746031746,
+     "surrogate_accuracy": 0.9246031746031746,
+     "synapses": 1598,
+     "neurons": 132,
+     "ticks": 3,
+     "train_loss": 0.0029850845454352077
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9047619047619048,
+     "surrogate_accuracy": 0.9126984126984127,
+     "synapses": 1049,
+     "neurons": 128,
+     "ticks": 3,
+     "train_loss": 0.002985572692118951
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.8095238095238095,
+     "surrogate_accuracy": 0.9047619047619048,
+     "synapses": 511,
+     "neurons": 123,
+     "ticks": 3,
+     "train_loss": 0.062323471525714276
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.6865079365079365,
+     "surrogate_accuracy": 0.8571428571428571,
+     "synapses": 233,
+     "neurons": 112,
+     "ticks": 3,
+     "train_loss": 0.22448569363535986
+    }
+   ],
+   "seconds": 382.1
+  },
+  {
+   "id": "r2_w128_lr0.003_b0.5_ws0.6_s0_val",
+   "width": 128,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.6,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9365079365079365,
+     "surrogate_accuracy": 0.9523809523809523,
+     "synapses": 10112,
+     "neurons": 202,
+     "ticks": 3,
+     "train_loss": 0.007538040100968223
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9166666666666666,
+     "surrogate_accuracy": 0.9484126984126984,
+     "synapses": 5056,
+     "neurons": 202,
+     "ticks": 3,
+     "train_loss": 0.005715977122205379
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9444444444444444,
+     "surrogate_accuracy": 0.9325396825396826,
+     "synapses": 2952,
+     "neurons": 197,
+     "ticks": 3,
+     "train_loss": 0.004858064540916133
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9206349206349206,
+     "surrogate_accuracy": 0.9285714285714286,
+     "synapses": 1938,
+     "neurons": 192,
+     "ticks": 3,
+     "train_loss": 0.005764014679713179
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.8611111111111112,
+     "surrogate_accuracy": 0.9206349206349206,
+     "synapses": 885,
+     "neurons": 167,
+     "ticks": 3,
+     "train_loss": 0.035030511794667187
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.5992063492063492,
+     "surrogate_accuracy": 0.8809523809523809,
+     "synapses": 405,
+     "neurons": 142,
+     "ticks": 3,
+     "train_loss": 0.1615110451433271
+    }
+   ],
+   "seconds": 438.8
+  },
+  {
+   "id": "r2_w128_lr0.003_b0.5_ws0.1_s0_val",
+   "width": 128,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9325396825396826,
+     "surrogate_accuracy": 0.9365079365079365,
+     "synapses": 10112,
+     "neurons": 202,
+     "ticks": 3,
+     "train_loss": 0.0055188157703482945
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9444444444444444,
+     "surrogate_accuracy": 0.9365079365079365,
+     "synapses": 5047,
+     "neurons": 200,
+     "ticks": 3,
+     "train_loss": 0.00403495465537507
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9404761904761905,
+     "surrogate_accuracy": 0.9404761904761905,
+     "synapses": 2933,
+     "neurons": 184,
+     "ticks": 3,
+     "train_loss": 0.004444513145488331
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9325396825396826,
+     "surrogate_accuracy": 0.9325396825396826,
+     "synapses": 1868,
+     "neurons": 163,
+     "ticks": 3,
+     "train_loss": 0.004740060625953029
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.9166666666666666,
+     "surrogate_accuracy": 0.9523809523809523,
+     "synapses": 873,
+     "neurons": 142,
+     "ticks": 3,
+     "train_loss": 0.04614817426319541
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.7658730158730159,
+     "surrogate_accuracy": 0.8849206349206349,
+     "synapses": 368,
+     "neurons": 121,
+     "ticks": 3,
+     "train_loss": 0.1388991564776057
+    }
+   ],
+   "seconds": 444.7
+  },
+  {
+   "id": "r2_w128_lr0.003_b0.5-0.2_ws0.6_s0_val",
+   "width": 128,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.003,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.6,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9404761904761905,
+     "surrogate_accuracy": 0.9563492063492064,
+     "synapses": 10112,
+     "neurons": 202,
+     "ticks": 3,
+     "train_loss": 0.007963173826172927
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9206349206349206,
+     "surrogate_accuracy": 0.9365079365079365,
+     "synapses": 5056,
+     "neurons": 202,
+     "ticks": 3,
+     "train_loss": 0.003981089698044542
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9365079365079365,
+     "surrogate_accuracy": 0.9603174603174603,
+     "synapses": 2998,
+     "neurons": 200,
+     "ticks": 3,
+     "train_loss": 0.003985803050526784
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9404761904761905,
+     "surrogate_accuracy": 0.9404761904761905,
+     "synapses": 1866,
+     "neurons": 187,
+     "ticks": 3,
+     "train_loss": 0.004016047293959859
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.876984126984127,
+     "surrogate_accuracy": 0.9047619047619048,
+     "synapses": 881,
+     "neurons": 170,
+     "ticks": 3,
+     "train_loss": 0.015948777287419322
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.746031746031746,
+     "surrogate_accuracy": 0.876984126984127,
+     "synapses": 389,
+     "neurons": 142,
+     "ticks": 3,
+     "train_loss": 0.1521817565175681
+    }
+   ],
+   "seconds": 439.2
+  },
+  {
+   "id": "r2_w128_lr0.01_b0.5_ws0.6_s0_val",
+   "width": 128,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.01,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.6,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.27380952380952384,
+     "surrogate_accuracy": 0.25,
+     "synapses": 10112,
+     "neurons": 202,
+     "ticks": 3,
+     "train_loss": 0.8010053190289197
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9126984126984127,
+     "surrogate_accuracy": 0.9325396825396826,
+     "synapses": 5025,
+     "neurons": 201,
+     "ticks": 3,
+     "train_loss": 0.004514831788655356
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9166666666666666,
+     "surrogate_accuracy": 0.9325396825396826,
+     "synapses": 3003,
+     "neurons": 200,
+     "ticks": 3,
+     "train_loss": 0.00422772765917621
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9126984126984127,
+     "surrogate_accuracy": 0.9325396825396826,
+     "synapses": 1949,
+     "neurons": 195,
+     "ticks": 3,
+     "train_loss": 0.0033350567434125913
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.8849206349206349,
+     "surrogate_accuracy": 0.9166666666666666,
+     "synapses": 911,
+     "neurons": 178,
+     "ticks": 3,
+     "train_loss": 0.016706003795227055
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.5595238095238095,
+     "surrogate_accuracy": 0.8928571428571429,
+     "synapses": 415,
+     "neurons": 159,
+     "ticks": 3,
+     "train_loss": 0.12224254372628995
+    }
+   ],
+   "seconds": 431.8
+  },
+  {
+   "id": "r2_w128_lr0.003_b0.5-0.2_ws0.1_s0_val",
+   "width": 128,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.003,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9246031746031746,
+     "surrogate_accuracy": 0.9285714285714286,
+     "synapses": 10112,
+     "neurons": 202,
+     "ticks": 3,
+     "train_loss": 0.005970173853602426
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9365079365079365,
+     "surrogate_accuracy": 0.9365079365079365,
+     "synapses": 5034,
+     "neurons": 199,
+     "ticks": 3,
+     "train_loss": 0.004975127778088658
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9285714285714286,
+     "surrogate_accuracy": 0.9404761904761905,
+     "synapses": 2934,
+     "neurons": 183,
+     "ticks": 3,
+     "train_loss": 0.0049754292049160815
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9285714285714286,
+     "surrogate_accuracy": 0.9246031746031746,
+     "synapses": 1806,
+     "neurons": 156,
+     "ticks": 3,
+     "train_loss": 0.0049759759117213795
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.9007936507936508,
+     "surrogate_accuracy": 0.8968253968253969,
+     "synapses": 831,
+     "neurons": 136,
+     "ticks": 3,
+     "train_loss": 0.019538263424964602
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.7579365079365079,
+     "surrogate_accuracy": 0.873015873015873,
+     "synapses": 336,
+     "neurons": 113,
+     "ticks": 3,
+     "train_loss": 0.15849671554967976
+    }
+   ],
+   "seconds": 434.3
+  },
+  {
+   "id": "r2_w128_lr0.01_b0.5_ws0.1_s0_val",
+   "width": 128,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.01,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9365079365079365,
+     "surrogate_accuracy": 0.9365079365079365,
+     "synapses": 10112,
+     "neurons": 202,
+     "ticks": 3,
+     "train_loss": 0.0021110823081421527
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9325396825396826,
+     "surrogate_accuracy": 0.9404761904761905,
+     "synapses": 4950,
+     "neurons": 186,
+     "ticks": 3,
+     "train_loss": 0.001993252787935516
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9126984126984127,
+     "surrogate_accuracy": 0.9365079365079365,
+     "synapses": 2976,
+     "neurons": 176,
+     "ticks": 3,
+     "train_loss": 0.0020079101914512905
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9087301587301587,
+     "surrogate_accuracy": 0.9325396825396826,
+     "synapses": 1873,
+     "neurons": 160,
+     "ticks": 3,
+     "train_loss": 0.0020892776087340853
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.8849206349206349,
+     "surrogate_accuracy": 0.9246031746031746,
+     "synapses": 856,
+     "neurons": 139,
+     "ticks": 3,
+     "train_loss": 0.012615959760502688
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.7857142857142857,
+     "surrogate_accuracy": 0.9087301587301587,
+     "synapses": 389,
+     "neurons": 125,
+     "ticks": 3,
+     "train_loss": 0.09283657942807147
+    }
+   ],
+   "seconds": 433.3
+  },
+  {
+   "id": "r2_w128_lr0.01_b0.5-0.2_ws0.1_s0_val",
+   "width": 128,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.01,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9404761904761905,
+     "surrogate_accuracy": 0.9365079365079365,
+     "synapses": 10112,
+     "neurons": 202,
+     "ticks": 3,
+     "train_loss": 0.002985077469115129
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9285714285714286,
+     "surrogate_accuracy": 0.9365079365079365,
+     "synapses": 4899,
+     "neurons": 186,
+     "ticks": 3,
+     "train_loss": 0.0019900497800233933
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9325396825396826,
+     "surrogate_accuracy": 0.9365079365079365,
+     "synapses": 2960,
+     "neurons": 173,
+     "ticks": 3,
+     "train_loss": 0.001990049965428883
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9166666666666666,
+     "surrogate_accuracy": 0.9325396825396826,
+     "synapses": 1836,
+     "neurons": 156,
+     "ticks": 3,
+     "train_loss": 0.001990051160290721
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.876984126984127,
+     "surrogate_accuracy": 0.9166666666666666,
+     "synapses": 892,
+     "neurons": 142,
+     "ticks": 3,
+     "train_loss": 0.004034006981445317
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.5992063492063492,
+     "surrogate_accuracy": 0.8253968253968254,
+     "synapses": 402,
+     "neurons": 127,
+     "ticks": 3,
+     "train_loss": 0.1294610048290264
+    }
+   ],
+   "seconds": 428.3
+  },
+  {
+   "id": "r2_w128_lr0.01_b0.5-0.2_ws0.6_s0_val",
+   "width": 128,
+   "seed": 0,
+   "part": "val",
+   "lr": 0.01,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.6,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.15079365079365079,
+     "surrogate_accuracy": 0.15079365079365079,
+     "synapses": 10112,
+     "neurons": 202,
+     "ticks": 3,
+     "train_loss": 0.8985074639268055
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9206349206349206,
+     "surrogate_accuracy": 0.9365079365079365,
+     "synapses": 5028,
+     "neurons": 201,
+     "ticks": 3,
+     "train_loss": 0.005970542633694648
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9325396825396826,
+     "surrogate_accuracy": 0.9523809523809523,
+     "synapses": 2979,
+     "neurons": 199,
+     "ticks": 3,
+     "train_loss": 0.005970301532702248
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9285714285714286,
+     "surrogate_accuracy": 0.9444444444444444,
+     "synapses": 1970,
+     "neurons": 197,
+     "ticks": 3,
+     "train_loss": 0.004975540124180385
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.8849206349206349,
+     "surrogate_accuracy": 0.9087301587301587,
+     "synapses": 909,
+     "neurons": 179,
+     "ticks": 3,
+     "train_loss": 0.006069526347785514
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.5555555555555556,
+     "surrogate_accuracy": 0.8809523809523809,
+     "synapses": 413,
+     "neurons": 158,
+     "ticks": 3,
+     "train_loss": 0.10234958200593024
+    }
+   ],
+   "seconds": 429.9
+  }
+ ],
+ "per_seed": [
+  {
+   "id": "r2_w32_lr0.003_b0.5_ws0.1_s1_test",
+   "width": 32,
+   "seed": 1,
+   "part": "test",
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9111111111111111,
+     "surrogate_accuracy": 0.9259259259259259,
+     "synapses": 3008,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.006755173334915447
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9203703703703704,
+     "surrogate_accuracy": 0.9259259259259259,
+     "synapses": 1504,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.005259454963607385
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.8888888888888888,
+     "surrogate_accuracy": 0.9222222222222223,
+     "synapses": 901,
+     "neurons": 105,
+     "ticks": 3,
+     "train_loss": 0.009049191276148923
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.8796296296296297,
+     "surrogate_accuracy": 0.9148148148148149,
+     "synapses": 596,
+     "neurons": 104,
+     "ticks": 3,
+     "train_loss": 0.018162050733463334
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.7666666666666667,
+     "surrogate_accuracy": 0.8777777777777778,
+     "synapses": 294,
+     "neurons": 102,
+     "ticks": 3,
+     "train_loss": 0.1923166402997986
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.5537037037037037,
+     "surrogate_accuracy": 0.6981481481481482,
+     "synapses": 144,
+     "neurons": 100,
+     "ticks": 3,
+     "train_loss": 0.41858310544332344
+    }
+   ],
+   "seconds": 432.8
+  },
+  {
+   "id": "r2_w32_lr0.003_b0.5_ws0.1_s2_test",
+   "width": 32,
+   "seed": 2,
+   "part": "test",
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.8962962962962963,
+     "surrogate_accuracy": 0.912962962962963,
+     "synapses": 3008,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.006921716572177812
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.8944444444444445,
+     "surrogate_accuracy": 0.9092592592592592,
+     "synapses": 1504,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.005518849007458123
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.8851851851851852,
+     "surrogate_accuracy": 0.9203703703703704,
+     "synapses": 902,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.007135368964907087
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.8759259259259259,
+     "surrogate_accuracy": 0.9037037037037037,
+     "synapses": 602,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.019263070994440284
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.7444444444444445,
+     "surrogate_accuracy": 0.8518518518518519,
+     "synapses": 296,
+     "neurons": 103,
+     "ticks": 3,
+     "train_loss": 0.18548495280688226
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.37592592592592594,
+     "surrogate_accuracy": 0.7685185185185185,
+     "synapses": 136,
+     "neurons": 97,
+     "ticks": 3,
+     "train_loss": 0.3843148036872004
+    }
+   ],
+   "seconds": 434.7
+  },
+  {
+   "id": "r2_w32_lr0.003_b0.5_ws0.1_s3_test",
+   "width": 32,
+   "seed": 3,
+   "part": "test",
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9222222222222223,
+     "surrogate_accuracy": 0.9259259259259259,
+     "synapses": 3008,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.01069289137473523
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9055555555555556,
+     "surrogate_accuracy": 0.9166666666666666,
+     "synapses": 1504,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.006951560374215676
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.8944444444444445,
+     "surrogate_accuracy": 0.9166666666666666,
+     "synapses": 902,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.009656058250950634
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.8814814814814815,
+     "surrogate_accuracy": 0.9037037037037037,
+     "synapses": 602,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.028575450950092885
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.7574074074074074,
+     "surrogate_accuracy": 0.8611111111111112,
+     "synapses": 290,
+     "neurons": 102,
+     "ticks": 3,
+     "train_loss": 0.24889170027241628
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.43148148148148147,
+     "surrogate_accuracy": 0.7481481481481481,
+     "synapses": 142,
+     "neurons": 99,
+     "ticks": 3,
+     "train_loss": 0.4638021650874617
+    }
+   ],
+   "seconds": 435.4
+  },
+  {
+   "id": "r2_w32_lr0.003_b0.5_ws0.1_s4_test",
+   "width": 32,
+   "seed": 4,
+   "part": "test",
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.924074074074074,
+     "surrogate_accuracy": 0.9388888888888889,
+     "synapses": 3008,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.005700441091728549
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9222222222222223,
+     "surrogate_accuracy": 0.9407407407407408,
+     "synapses": 1504,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.0033214007958017734
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.8888888888888888,
+     "surrogate_accuracy": 0.9277777777777778,
+     "synapses": 902,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.008206255342064052
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.8851851851851852,
+     "surrogate_accuracy": 0.912962962962963,
+     "synapses": 599,
+     "neurons": 104,
+     "ticks": 3,
+     "train_loss": 0.03698964763567355
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.75,
+     "surrogate_accuracy": 0.8648148148148148,
+     "synapses": 285,
+     "neurons": 101,
+     "ticks": 3,
+     "train_loss": 0.23035439862138865
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.37222222222222223,
+     "surrogate_accuracy": 0.6833333333333333,
+     "synapses": 124,
+     "neurons": 94,
+     "ticks": 3,
+     "train_loss": 0.5048189963732084
+    }
+   ],
+   "seconds": 437.9
+  },
+  {
+   "id": "r2_w32_lr0.003_b0.5_ws0.1_s0_test",
+   "width": 32,
+   "seed": 0,
+   "part": "test",
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9148148148148149,
+     "surrogate_accuracy": 0.9333333333333333,
+     "synapses": 3008,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.00354860084014439
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9185185185185185,
+     "surrogate_accuracy": 0.9351851851851852,
+     "synapses": 1504,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.0020435513319404927
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.912962962962963,
+     "surrogate_accuracy": 0.924074074074074,
+     "synapses": 902,
+     "neurons": 106,
+     "ticks": 3,
+     "train_loss": 0.00487514826222485
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.8740740740740741,
+     "surrogate_accuracy": 0.9092592592592592,
+     "synapses": 594,
+     "neurons": 102,
+     "ticks": 3,
+     "train_loss": 0.020806088151641627
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.7666666666666667,
+     "surrogate_accuracy": 0.8555555555555555,
+     "synapses": 288,
+     "neurons": 100,
+     "ticks": 3,
+     "train_loss": 0.18849607396897425
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.5351851851851852,
+     "surrogate_accuracy": 0.7388888888888889,
+     "synapses": 137,
+     "neurons": 95,
+     "ticks": 3,
+     "train_loss": 0.4303668544908139
+    }
+   ],
+   "seconds": 440.1
+  },
+  {
+   "id": "r2_w64_lr0.01_b0.5-0.2_ws0.1_s4_test",
+   "width": 64,
+   "seed": 4,
+   "part": "test",
+   "lr": 0.01,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9388888888888889,
+     "surrogate_accuracy": 0.9407407407407408,
+     "synapses": 5376,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.003182182337452427
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9296296296296296,
+     "surrogate_accuracy": 0.9388888888888889,
+     "synapses": 2672,
+     "neurons": 135,
+     "ticks": 3,
+     "train_loss": 0.003182179829133339
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9222222222222223,
+     "surrogate_accuracy": 0.9277777777777778,
+     "synapses": 1583,
+     "neurons": 128,
+     "ticks": 3,
+     "train_loss": 0.0023866367449930075
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9055555555555556,
+     "surrogate_accuracy": 0.9111111111111111,
+     "synapses": 1036,
+     "neurons": 124,
+     "ticks": 3,
+     "train_loss": 0.0023869449817647227
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.8444444444444444,
+     "surrogate_accuracy": 0.8851851851851852,
+     "synapses": 511,
+     "neurons": 119,
+     "ticks": 3,
+     "train_loss": 0.03863513329140936
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.5444444444444444,
+     "surrogate_accuracy": 0.8444444444444444,
+     "synapses": 222,
+     "neurons": 111,
+     "ticks": 3,
+     "train_loss": 0.22924441019278832
+    }
+   ],
+   "seconds": 463.5
+  },
+  {
+   "id": "r2_w64_lr0.01_b0.5-0.2_ws0.1_s1_test",
+   "width": 64,
+   "seed": 1,
+   "part": "test",
+   "lr": 0.01,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9203703703703704,
+     "surrogate_accuracy": 0.9203703703703704,
+     "synapses": 5376,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.005568816003390034
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9148148148148149,
+     "surrogate_accuracy": 0.9222222222222223,
+     "synapses": 2670,
+     "neurons": 132,
+     "ticks": 3,
+     "train_loss": 0.005568814774813114
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9203703703703704,
+     "surrogate_accuracy": 0.9296296296296296,
+     "synapses": 1592,
+     "neurons": 126,
+     "ticks": 3,
+     "train_loss": 0.005568819090273487
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.8944444444444445,
+     "surrogate_accuracy": 0.9092592592592592,
+     "synapses": 1042,
+     "neurons": 122,
+     "ticks": 3,
+     "train_loss": 0.005569167639844601
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.8222222222222222,
+     "surrogate_accuracy": 0.8814814814814815,
+     "synapses": 514,
+     "neurons": 120,
+     "ticks": 3,
+     "train_loss": 0.03923109806848227
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.5,
+     "surrogate_accuracy": 0.8407407407407408,
+     "synapses": 227,
+     "neurons": 111,
+     "ticks": 3,
+     "train_loss": 0.24724112098728607
+    }
+   ],
+   "seconds": 464.4
+  },
+  {
+   "id": "r2_w64_lr0.01_b0.5-0.2_ws0.1_s0_test",
+   "width": 64,
+   "seed": 0,
+   "part": "test",
+   "lr": 0.01,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9259259259259259,
+     "surrogate_accuracy": 0.9333333333333333,
+     "synapses": 5376,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.002386642336354578
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.924074074074074,
+     "surrogate_accuracy": 0.9277777777777778,
+     "synapses": 2679,
+     "neurons": 133,
+     "ticks": 3,
+     "train_loss": 0.001591090006767484
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9166666666666666,
+     "surrogate_accuracy": 0.9333333333333333,
+     "synapses": 1577,
+     "neurons": 127,
+     "ticks": 3,
+     "train_loss": 0.0015910983163379153
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9166666666666666,
+     "surrogate_accuracy": 0.924074074074074,
+     "synapses": 1043,
+     "neurons": 124,
+     "ticks": 3,
+     "train_loss": 0.0023877750383217156
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.7925925925925926,
+     "surrogate_accuracy": 0.8888888888888888,
+     "synapses": 521,
+     "neurons": 123,
+     "ticks": 3,
+     "train_loss": 0.04488480370378868
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.42962962962962964,
+     "surrogate_accuracy": 0.7833333333333333,
+     "synapses": 233,
+     "neurons": 113,
+     "ticks": 3,
+     "train_loss": 0.2566345506327603
+    }
+   ],
+   "seconds": 464.4
+  },
+  {
+   "id": "r2_w64_lr0.01_b0.5-0.2_ws0.1_s3_test",
+   "width": 64,
+   "seed": 3,
+   "part": "test",
+   "lr": 0.01,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9314814814814815,
+     "surrogate_accuracy": 0.9388888888888889,
+     "synapses": 5376,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.00795545141380352
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.937037037037037,
+     "surrogate_accuracy": 0.937037037037037,
+     "synapses": 2676,
+     "neurons": 133,
+     "ticks": 3,
+     "train_loss": 0.007955449495392381
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9203703703703704,
+     "surrogate_accuracy": 0.9259259259259259,
+     "synapses": 1599,
+     "neurons": 129,
+     "ticks": 3,
+     "train_loss": 0.007955450951828839
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9,
+     "surrogate_accuracy": 0.9166666666666666,
+     "synapses": 1062,
+     "neurons": 128,
+     "ticks": 3,
+     "train_loss": 0.007956173864733568
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.8351851851851851,
+     "surrogate_accuracy": 0.8814814814814815,
+     "synapses": 505,
+     "neurons": 120,
+     "ticks": 3,
+     "train_loss": 0.03554533042200299
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.5851851851851851,
+     "surrogate_accuracy": 0.8425925925925926,
+     "synapses": 232,
+     "neurons": 112,
+     "ticks": 3,
+     "train_loss": 0.21439760365770127
+    }
+   ],
+   "seconds": 466.7
+  },
+  {
+   "id": "r2_w64_lr0.01_b0.5-0.2_ws0.1_s2_test",
+   "width": 64,
+   "seed": 2,
+   "part": "test",
+   "lr": 0.01,
+   "betas": [
+    0.5,
+    0.2
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.8962962962962963,
+     "surrogate_accuracy": 0.9148148148148149,
+     "synapses": 5376,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.0031821811088785243
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9092592592592592,
+     "surrogate_accuracy": 0.9111111111111111,
+     "synapses": 2688,
+     "neurons": 138,
+     "ticks": 3,
+     "train_loss": 0.0031821799146123735
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.8981481481481481,
+     "surrogate_accuracy": 0.9074074074074074,
+     "synapses": 1609,
+     "neurons": 136,
+     "ticks": 3,
+     "train_loss": 0.003182222168048358
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9092592592592592,
+     "surrogate_accuracy": 0.912962962962963,
+     "synapses": 1052,
+     "neurons": 130,
+     "ticks": 3,
+     "train_loss": 0.0031830728619562524
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.825925925925926,
+     "surrogate_accuracy": 0.8777777777777778,
+     "synapses": 507,
+     "neurons": 124,
+     "ticks": 3,
+     "train_loss": 0.039927692639339256
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.6037037037037037,
+     "surrogate_accuracy": 0.8333333333333334,
+     "synapses": 222,
+     "neurons": 112,
+     "ticks": 3,
+     "train_loss": 0.21864915247298147
+    }
+   ],
+   "seconds": 466.8
+  },
+  {
+   "id": "r2_w128_lr0.003_b0.5_ws0.1_s1_test",
+   "width": 128,
+   "seed": 1,
+   "part": "test",
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9333333333333333,
+     "surrogate_accuracy": 0.9314814814814815,
+     "synapses": 10112,
+     "neurons": 202,
+     "ticks": 3,
+     "train_loss": 0.006856348042463943
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9259259259259259,
+     "surrogate_accuracy": 0.9296296296296296,
+     "synapses": 5046,
+     "neurons": 201,
+     "ticks": 3,
+     "train_loss": 0.005655434191604648
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9148148148148149,
+     "surrogate_accuracy": 0.9314814814814815,
+     "synapses": 2989,
+     "neurons": 192,
+     "ticks": 3,
+     "train_loss": 0.005837118738595574
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9203703703703704,
+     "surrogate_accuracy": 0.9277777777777778,
+     "synapses": 1929,
+     "neurons": 176,
+     "ticks": 3,
+     "train_loss": 0.005459099532999387
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.8574074074074074,
+     "surrogate_accuracy": 0.912962962962963,
+     "synapses": 910,
+     "neurons": 156,
+     "ticks": 3,
+     "train_loss": 0.029130283940842893
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.6777777777777778,
+     "surrogate_accuracy": 0.8814814814814815,
+     "synapses": 376,
+     "neurons": 130,
+     "ticks": 3,
+     "train_loss": 0.17269892837051576
+    }
+   ],
+   "seconds": 523.5
+  },
+  {
+   "id": "r2_w128_lr0.003_b0.5_ws0.1_s0_test",
+   "width": 128,
+   "seed": 0,
+   "part": "test",
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9259259259259259,
+     "surrogate_accuracy": 0.9296296296296296,
+     "synapses": 10112,
+     "neurons": 202,
+     "ticks": 3,
+     "train_loss": 0.004785620929865088
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9296296296296296,
+     "surrogate_accuracy": 0.9259259259259259,
+     "synapses": 5030,
+     "neurons": 198,
+     "ticks": 3,
+     "train_loss": 0.0032931543887813513
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9111111111111111,
+     "surrogate_accuracy": 0.9296296296296296,
+     "synapses": 2973,
+     "neurons": 187,
+     "ticks": 3,
+     "train_loss": 0.0029478902464732545
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9185185185185185,
+     "surrogate_accuracy": 0.924074074074074,
+     "synapses": 1892,
+     "neurons": 172,
+     "ticks": 3,
+     "train_loss": 0.0032566077105928054
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.8740740740740741,
+     "surrogate_accuracy": 0.9185185185185185,
+     "synapses": 856,
+     "neurons": 143,
+     "ticks": 3,
+     "train_loss": 0.06180548195432168
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.7648148148148148,
+     "surrogate_accuracy": 0.9074074074074074,
+     "synapses": 378,
+     "neurons": 124,
+     "ticks": 3,
+     "train_loss": 0.1774847688207834
+    }
+   ],
+   "seconds": 525.1
+  },
+  {
+   "id": "r2_w128_lr0.003_b0.5_ws0.1_s2_test",
+   "width": 128,
+   "seed": 2,
+   "part": "test",
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.9148148148148149,
+     "surrogate_accuracy": 0.9185185185185185,
+     "synapses": 10112,
+     "neurons": 202,
+     "ticks": 3,
+     "train_loss": 0.0062717202935294565
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9111111111111111,
+     "surrogate_accuracy": 0.9185185185185185,
+     "synapses": 5048,
+     "neurons": 201,
+     "ticks": 3,
+     "train_loss": 0.004876596009918941
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9074074074074074,
+     "surrogate_accuracy": 0.9148148148148149,
+     "synapses": 3003,
+     "neurons": 195,
+     "ticks": 3,
+     "train_loss": 0.0045825470787197314
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.912962962962963,
+     "surrogate_accuracy": 0.9222222222222223,
+     "synapses": 1858,
+     "neurons": 173,
+     "ticks": 3,
+     "train_loss": 0.005225355276861021
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.8666666666666667,
+     "surrogate_accuracy": 0.912962962962963,
+     "synapses": 892,
+     "neurons": 155,
+     "ticks": 3,
+     "train_loss": 0.028737944169730533
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.7648148148148148,
+     "surrogate_accuracy": 0.8574074074074074,
+     "synapses": 377,
+     "neurons": 127,
+     "ticks": 3,
+     "train_loss": 0.12412284496810552
+    }
+   ],
+   "seconds": 395.7
+  },
+  {
+   "id": "r2_w128_lr0.003_b0.5_ws0.1_s3_test",
+   "width": 128,
+   "seed": 3,
+   "part": "test",
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.937037037037037,
+     "surrogate_accuracy": 0.9388888888888889,
+     "synapses": 10112,
+     "neurons": 202,
+     "ticks": 3,
+     "train_loss": 0.0071265855075215954
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9462962962962963,
+     "surrogate_accuracy": 0.9462962962962963,
+     "synapses": 5029,
+     "neurons": 198,
+     "ticks": 3,
+     "train_loss": 0.0048521404994831124
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.937037037037037,
+     "surrogate_accuracy": 0.9407407407407408,
+     "synapses": 3005,
+     "neurons": 193,
+     "ticks": 3,
+     "train_loss": 0.004496469551833702
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9092592592592592,
+     "surrogate_accuracy": 0.95,
+     "synapses": 1887,
+     "neurons": 171,
+     "ticks": 3,
+     "train_loss": 0.005668521153073126
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.8685185185185185,
+     "surrogate_accuracy": 0.9314814814814815,
+     "synapses": 885,
+     "neurons": 151,
+     "ticks": 3,
+     "train_loss": 0.03594229400486575
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.7648148148148148,
+     "surrogate_accuracy": 0.8925925925925926,
+     "synapses": 391,
+     "neurons": 128,
+     "ticks": 3,
+     "train_loss": 0.1513559656733183
+    }
+   ],
+   "seconds": 394.9
+  },
+  {
+   "id": "r2_w128_lr0.003_b0.5_ws0.1_s4_test",
+   "width": 128,
+   "seed": 4,
+   "part": "test",
+   "lr": 0.003,
+   "betas": [
+    0.5
+   ],
+   "weight_scale": 0.1,
+   "levels": [
+    {
+     "sparsity": 0.0,
+     "engine_accuracy": 0.924074074074074,
+     "surrogate_accuracy": 0.9425925925925925,
+     "synapses": 10112,
+     "neurons": 202,
+     "ticks": 3,
+     "train_loss": 0.0054187220878386955
+    },
+    {
+     "sparsity": 0.5,
+     "engine_accuracy": 0.9259259259259259,
+     "surrogate_accuracy": 0.9444444444444444,
+     "synapses": 5056,
+     "neurons": 202,
+     "ticks": 3,
+     "train_loss": 0.0024969009351640077
+    },
+    {
+     "sparsity": 0.7,
+     "engine_accuracy": 0.9277777777777778,
+     "surrogate_accuracy": 0.937037037037037,
+     "synapses": 3025,
+     "neurons": 199,
+     "ticks": 3,
+     "train_loss": 0.0026854851230390044
+    },
+    {
+     "sparsity": 0.8,
+     "engine_accuracy": 0.9092592592592592,
+     "surrogate_accuracy": 0.9314814814814815,
+     "synapses": 1986,
+     "neurons": 186,
+     "ticks": 3,
+     "train_loss": 0.0031887108492997277
+    },
+    {
+     "sparsity": 0.9,
+     "engine_accuracy": 0.8685185185185185,
+     "surrogate_accuracy": 0.9222222222222223,
+     "synapses": 911,
+     "neurons": 158,
+     "ticks": 3,
+     "train_loss": 0.028985874806162413
+    },
+    {
+     "sparsity": 0.95,
+     "engine_accuracy": 0.7555555555555555,
+     "surrogate_accuracy": 0.8796296296296297,
+     "synapses": 404,
+     "neurons": 131,
+     "ticks": 3,
+     "train_loss": 0.13713439960186083
+    }
+   ],
+   "seconds": 397.7
+  }
+ ]
+}
